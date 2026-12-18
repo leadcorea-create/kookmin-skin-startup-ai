@@ -1,0 +1,1046 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI로 여는 내 피부관리실 | 피부미용 창업컨설팅 강의안</title>
+<meta name="description" content="국민대학교 피부미용 전공 창업컨설팅 2시간 실습 교안. 시장조사, 페르소나, 채널 세팅, 콘텐츠 기획, 쇼츠·릴스 대본과 제작, 정부지원사업 사업계획서까지.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
+<style>
+:root{color-scheme:dark;--bg:#0b0a0e;--bg2:#100e13;--panel:#141218;--panel2:#1a161d;--text:#f7f0ea;--muted:#bbb0aa;--acc:#f6cdb1;--acc2:#ffdca6;--ink:#f6cdb1;--line:#2d2830;--line2:#4a3f45;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--btnbg:#17141b;--onacc:#221612;--code:#0f0d12;--shadow:0 20px 60px #0009}
+html[data-theme=light]{color-scheme:light;--bg:#f8f3ee;--bg2:#f2ebe4;--panel:#fffdfb;--panel2:#fbf5f0;--text:#1d1719;--muted:#6b605b;--acc:#e7a985;--acc2:#d98f5f;--ink:#9c4b2b;--line:#e4d8cf;--line2:#cdb9ad;--btnbg:#fff;--onacc:#2a1710;--code:#f6efe9;--shadow:0 16px 40px #6b4a3a22}
+html.big{font-size:118%}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 "Pretendard",system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer}
+h1,h2,h3,h4,p{margin:0}
+h1,h2,h3,h4{line-height:1.18;letter-spacing:-.04em}
+p+p{margin-top:.55em}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.wrap{width:min(1210px,calc(100% - 56px));margin:auto}
+.eyebrow,.mono{font:700 12px/1.5 var(--mono);letter-spacing:.17em;color:var(--ink);text-transform:uppercase}
+.muted{color:var(--muted)}
+.ink{color:var(--ink)}
+.hidden,[hidden]{display:none!important}
+/* top nav */
+.topbar{position:sticky;top:0;z-index:20;padding:12px 0;background:linear-gradient(var(--bg) 55%,transparent)}
+.pill{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:7px 8px 7px 20px;background:color-mix(in srgb,var(--bg2) 86%,transparent);backdrop-filter:blur(14px);box-shadow:var(--shadow)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.03em;white-space:nowrap;margin-right:auto}
+.brand i{width:10px;height:10px;border-radius:50%;background:var(--acc);box-shadow:0 0 18px var(--acc)}
+.brand small{font:700 10px var(--mono);letter-spacing:.12em;color:var(--muted)}
+.navlinks{display:flex;gap:2px;flex-wrap:wrap}
+.navlinks a{padding:7px 13px;border-radius:999px;font-weight:700;font-size:15px;white-space:nowrap}
+.navlinks a small{font:600 11px var(--mono);color:var(--muted);margin-right:6px}
+.navlinks a[aria-current=page]{background:var(--acc);color:var(--onacc)}
+.navlinks a[aria-current=page] small{color:var(--onacc)}
+.tools{display:flex;gap:6px}
+.chip{border:1px solid var(--line2);background:var(--btnbg);border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:700;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line2);border-radius:4px;padding:9px 16px;background:var(--btnbg);font-weight:750;line-height:1.25;text-align:center}
+.btn:hover{border-color:var(--acc)}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+.btn.sm{min-height:36px;padding:6px 12px;font-size:14px}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}
+/* cinema */
+.cinema{height:235vh;height:235svh;position:relative;background:#09080c;margin-top:-70px}
+.screen{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;isolation:isolate}
+.screen canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.screen::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,#09080c 0%,#09080cb0 24%,transparent 58%);z-index:1}
+.cin{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(34px,8vh,96px);pointer-events:none;color:#f7f0ea}
+.cin a,.cin button{pointer-events:auto}
+.cin .index{position:absolute;top:96px;left:0;color:#e8d6c8}
+.cin .skip{position:absolute;top:90px;right:0;font-size:14px;text-decoration:underline;text-underline-offset:5px}
+.t3d-stage{position:absolute;left:12vw;right:0;top:15%;display:flex;justify-content:center;perspective:900px;pointer-events:none}
+.t3d{font:900 clamp(50px,12vw,180px)/.9 "Pretendard",Georgia,serif;letter-spacing:-.03em;color:#f3d2b6;background:linear-gradient(180deg,#fff3e6 0%,#f4cfae 38%,#c98c64 70%,#8c5a3f 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;transform-origin:50% 100%;transform:translateY(calc((1 - var(--t,0)) * 120px)) rotateX(calc((1 - var(--t,0)) * 68deg)) scale(calc(.72 + var(--t,0) * .28));opacity:var(--t,0);filter:drop-shadow(0 1px 0 #b9805d) drop-shadow(0 2px 0 #a8714f) drop-shadow(0 3px 0 #976343) drop-shadow(0 4px 0 #865637) drop-shadow(0 5px 0 #74492e) drop-shadow(0 7px 0 #5e3a25) drop-shadow(0 22px 26px #000c);white-space:nowrap}
+.t3d-sub{position:absolute;left:12vw;right:0;top:calc(15% + clamp(52px,12.5vw,185px));text-align:center;font:700 12px var(--mono);letter-spacing:.6em;color:#e8c6ab;opacity:var(--t,0)}
+.scrollhint{position:absolute;left:50%;bottom:44px;transform:translateX(-50%);color:#e8c6ab!important;opacity:calc(1 - var(--t,0) * 1.5)}
+.reveal-h{opacity:var(--h,0);transform:translateY(calc((1 - var(--h,0)) * 26px))}
+.reel-title{font-weight:880;font-size:clamp(40px,6.4vw,92px);line-height:1.02;letter-spacing:-.065em}
+.reel-title span{color:#f6cdb1}
+.cin p.lead{max-width:640px;margin-top:16px;font-size:clamp(16px,1.6vw,19px);color:#e6dbd3}
+/* sections */
+.sec{padding:84px 0 20px}
+.sec h2.big{font-size:clamp(34px,5.2vw,62px);margin:10px 0 14px}
+.sec .intro{max-width:760px;color:var(--muted);font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.grid.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:980px){.grid[style*='repeat(5']{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:760px){.grid[style*='repeat(5']{grid-template-columns:1fr!important}}
+.card{position:relative;display:flex;flex-direction:column;gap:10px;padding:22px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(150deg,var(--panel2),var(--panel) 70%);min-width:0;transition:transform .18s,border-color .18s}
+a.card:hover{transform:translateY(-3px);border-color:var(--acc)}
+.card h3{font-size:22px}
+.card p{color:var(--muted);font-size:15px}
+.card>.num{align-self:flex-start}
+.num{display:inline-grid;place-items:center;min-width:32px;height:32px;padding:0 8px;border:1px solid var(--line2);border-radius:4px;font:700 13px var(--mono);color:var(--ink)}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;padding:3px 9px;border-radius:999px;border:1px solid var(--line2);white-space:nowrap}
+.tag i{width:7px;height:7px;border-radius:50%;background:currentColor}
+.t-pickle{color:#9fe07a}.t-gpt{color:#7fd8c3}.t-google{color:#8fb6ff}.t-claude{color:#f2a27a}.t-modu{color:#f6d66b}.t-edit{color:#d7a6ff}
+html[data-theme=light] .t-pickle{color:#3f8a1f}html[data-theme=light] .t-gpt{color:#16806a}html[data-theme=light] .t-google{color:#2a5fc9}html[data-theme=light] .t-claude{color:#b2502a}html[data-theme=light] .t-modu{color:#8c6a00}html[data-theme=light] .t-edit{color:#7a3fb0}
+.result{font-size:14.5px;color:var(--text)!important}
+.result b{color:var(--ink);margin-right:6px}
+.foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:750;font-size:14px;color:var(--ink)}
+.steps4{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px;padding:0;list-style:none}
+.steps4 li{border-top:2px solid var(--acc);padding-top:14px}
+.steps4 li b{font:700 13px var(--mono);color:var(--ink)}
+.steps4 h3{font-size:20px;margin:6px 0}
+.steps4 p{color:var(--muted);font-size:15px}
+.tip{border:1px solid var(--line);border-left:3px solid var(--acc2);border-radius:6px;background:var(--panel);padding:18px 20px;margin-top:20px}
+.tip p{color:var(--muted)}
+.tip strong{color:var(--text)}
+.inst{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:clamp(20px,4vw,48px);align-items:center;margin-top:14px}
+.inst-photo{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
+.inst-photo img{display:block;width:100%;height:auto}
+.inst-role{font-size:clamp(17px,2vw,21px);font-weight:750;color:var(--text);margin:0 0 18px}
+.inst-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.inst-list li{position:relative;padding:10px 0 10px 26px;border-top:1px solid var(--line);font-size:15.5px}
+.inst-list li::before{content:'✓';position:absolute;left:2px;top:10px;color:var(--acc);font-weight:900}
+@media(max-width:760px){.inst{grid-template-columns:1fr}.inst-photo{max-width:320px}.inst-list{grid-template-columns:1fr}}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;min-width:0}
+.box h2{font-size:24px;margin-bottom:12px}
+.box h3{font-size:18px;margin:14px 0 4px}
+.box ul,.box ol{padding-left:20px;margin:8px 0 0}
+.box li{margin-bottom:6px}
+.box li::marker{color:var(--ink)}
+pre,.prompt{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0;background:var(--code);border:1px solid var(--line);border-radius:8px;padding:14px 16px;font-size:15px;line-height:1.75}
+.prompt mark{background:color-mix(in srgb,var(--acc) 26%,transparent);color:inherit;border-radius:3px;padding:0 2px}
+.quote{border-left:3px solid var(--acc);padding:4px 0 4px 18px;margin:12px 0;font-size:clamp(16px,1.6vw,19px);line-height:1.8}
+.quote mark{background:color-mix(in srgb,var(--acc) 26%,transparent);color:inherit;border-radius:3px;padding:0 2px}
+/* timeline */
+.tl{margin-top:30px;border-top:1px solid var(--line)}
+.tl>details{border-bottom:1px solid var(--line)}
+.tl>details>summary{list-style:none;display:grid;grid-template-columns:120px 1fr auto;align-items:center;gap:18px;padding:22px 4px;cursor:pointer}
+.tl>details>summary::-webkit-details-marker{display:none}
+.tl>details>summary .time{font:700 13px var(--mono);letter-spacing:.12em;color:var(--ink)}
+.tl>details>summary h3{font-size:clamp(20px,2.4vw,28px)}
+.tl>details>summary .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.tl>details>summary .pm{font-size:26px;color:var(--muted);transition:transform .2s}
+.tl>details[open]>summary .pm{transform:rotate(45deg)}
+.tl .body{padding:0 4px 26px 142px;display:grid;gap:14px;max-width:1060px}
+.tl .goal{font-size:17px}
+.tl .ask{border-left:3px solid var(--acc2);padding:2px 0 2px 14px;color:var(--ink);font-weight:650}
+.pts{margin:0;padding-left:20px;display:grid;gap:6px}.pts li{font-size:16px;line-height:1.7}.pts li::marker{color:var(--ink)}
+.plan td{padding:14px 10px}.plan .pts li{font-size:14.5px}
+.scriptbox{border:1px dashed var(--line2);border-radius:10px;background:var(--panel);padding:4px 18px}
+.scriptbox>summary{cursor:pointer;padding:12px 0;font:700 12.5px var(--mono);letter-spacing:.14em;color:var(--ink);list-style:none}
+.scriptbox>summary::-webkit-details-marker{display:none}
+.scriptbox>summary::before{content:'+ ';}
+.scriptbox[open]>summary::before{content:'– '}
+.say{padding:0 0 14px}
+.say p{margin:0 0 10px;font-size:16.5px;line-height:1.85}
+.cue{display:inline-block;font:700 11.5px var(--mono);letter-spacing:.06em;padding:1px 7px;border-radius:4px;margin-right:6px;vertical-align:2px;border:1px solid var(--line2);color:var(--ink)}
+body.noscript .scriptbox,body.noscript .script-only{display:none!important}
+/* lab detail */
+.lab-top{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.labhero{border:1px solid var(--line);border-radius:16px;padding:clamp(22px,4vw,42px);background:radial-gradient(ellipse at 85% 0%,color-mix(in srgb,var(--acc) 16%,transparent),transparent 60%),linear-gradient(160deg,var(--panel2),var(--panel))}
+.labhero h1{font-size:clamp(32px,5vw,62px);margin:12px 0 14px}
+.labhero .before b{color:var(--ink);margin-right:8px}
+.saybar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.saybar b{color:var(--ink)}
+.split{display:grid;grid-template-columns:1.25fr .9fr;gap:16px;margin-top:16px;align-items:start}
+.stack{display:grid;gap:16px}
+.steplist{list-style:none;padding:0;margin:0;counter-reset:st}
+.steplist li{counter-increment:st;display:grid;grid-template-columns:30px 1fr;gap:12px;padding:16px 0;border-top:1px solid var(--line)}
+.steplist li::before{content:counter(st);display:grid;place-items:center;width:28px;height:28px;border-radius:4px;background:var(--acc);color:var(--onacc);font-weight:800;font-size:14px}
+.steplist h3{font-size:17px;margin:0 0 4px}
+.steplist p{color:var(--muted);font-size:15.5px}
+.steplist label{display:inline-flex;gap:8px;align-items:center;margin-top:8px;font-size:14px;color:var(--muted);cursor:pointer}
+.more{margin-top:10px;padding:12px 14px;border-radius:8px;background:var(--code);border:1px solid var(--line);font-size:15px}
+.more b{display:block;color:var(--ink);font-size:13px;margin-bottom:2px}
+.links{display:flex;gap:8px;flex-wrap:wrap}
+details.plain{border:1px solid var(--line);border-radius:10px;padding:2px 16px;background:var(--panel)}
+details.plain>summary{cursor:pointer;padding:12px 0;font-weight:750}
+/* form */
+.form{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px}
+.form label{display:block;font-weight:750;font-size:14.5px;margin-bottom:5px}
+.form input,.form textarea{width:100%;border:1px solid var(--line2);background:var(--code);border-radius:6px;padding:10px 12px}
+.form textarea{min-height:76px;resize:vertical}
+.form .full{grid-column:1/-1}
+/* misc */
+.filter{display:flex;gap:6px;flex-wrap:wrap;margin-top:22px}
+.ptable{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:10px}
+.ptable th,.ptable td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+.ptable th{color:var(--ink);font-weight:750;white-space:nowrap}
+.src{font-size:13px;color:var(--muted);margin-top:10px}
+.src a{text-decoration:underline;text-underline-offset:3px}
+.toc{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 30px}
+.toc li a{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:13px 2px;border-bottom:1px solid var(--line)}
+.toc li a:hover{color:var(--ink)}
+.toc .mono{font-size:12px}
+.sitefoot{border-top:1px solid var(--line);margin-top:80px;padding:26px 0;color:var(--muted);font-size:14px}
+.sitefoot .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#status{position:fixed;bottom:16px;right:16px;z-index:40;max-width:calc(100% - 32px)}
+.toast{display:block;background:var(--acc);color:var(--onacc);border-radius:8px;padding:11px 14px;font-weight:750;box-shadow:var(--shadow)}
+.pagehead{padding:46px 0 10px}
+.pagehead h1{font-size:clamp(40px,7vw,86px);margin:10px 0 14px;letter-spacing:-.06em}
+.pagehead p{max-width:820px;color:var(--muted);font-size:17px;border-top:1px solid var(--line);padding-top:14px}
+.badge-store{display:inline-flex;gap:8px;align-items:center;font-size:13.5px;border:1px solid var(--line2);border-radius:999px;padding:5px 12px;background:var(--panel)}
+.badge-store b{color:var(--ink)}
+.checks{list-style:none;padding:0;margin:0}
+.checks li{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.checks input{margin-top:6px;accent-color:var(--acc)}
+.mfr{display:grid;grid-template-columns:220px 1fr;gap:24px;margin-top:26px}
+.mtabs{display:flex;flex-direction:column;gap:6px;position:sticky;top:96px;align-self:start}
+.mtabs a{padding:10px 14px;border:1px solid var(--line);border-radius:8px;font-weight:750}
+.mtabs a[aria-current=true]{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.msec{scroll-margin-top:96px;margin-bottom:22px}
+.script-page .part{border-top:1px solid var(--line);padding:28px 0}
+.script-page .part h2{font-size:clamp(22px,2.8vw,30px);margin:6px 0 14px}
+@media(max-width:980px){.navlinks a small{display:none}.navlinks a{padding:7px 9px;font-size:14px}.grid,.grid.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.steps4{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}.tl .body{padding-left:4px}.tl>details>summary{grid-template-columns:90px 1fr auto}.mfr{grid-template-columns:1fr}.mtabs{position:static;flex-direction:row;flex-wrap:wrap}}
+@media(max-width:760px){.wrap{width:calc(100% - 28px)}.pill{flex-wrap:wrap;border-radius:18px;padding:10px 12px}.brand{width:100%}.navlinks{order:3;width:100%}.grid,.grid.g2,.grid.g4,.toc,.form{grid-template-columns:1fr}.steps4{grid-template-columns:1fr}.tl>details>summary{grid-template-columns:1fr auto;gap:6px}.tl>details>summary .time{grid-column:1/-1}.cin .index{top:150px}.cin .skip{top:146px}.cinema{margin-top:-150px}.t3d-stage{left:0;top:37%}.t3d-sub{left:0;top:calc(37% + 15vw);letter-spacing:.35em}}
+@media print{.topbar,.cinema,.actions,.btn,.chip,.filter,#status,.sitefoot,.lab-top{display:none!important}body{background:#fff;color:#000}.box,.card,.labhero,.prompt,.scriptbox{border-color:#bbb;background:#fff}.scriptbox{display:block!important}.tl details>.body{display:grid}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="sr-only" href="#app" style="position:absolute;left:-9999px">본문으로 건너뛰기</a>
+<header class="topbar">
+  <div class="wrap pill">
+    <a class="brand" href="#/start"><i></i>AI 피부관리실 창업 라이브<small>KOOKMIN · SKIN BIZ LAB</small></a>
+    <nav class="navlinks" aria-label="교안 메뉴">
+      <a href="#/start" data-nav="start"><small>01</small>시작</a>
+      <a href="#/curriculum" data-nav="curriculum"><small>02</small>커리큘럼</a>
+      <a href="#/labs" data-nav="labs"><small>03</small>실습</a>
+      <a href="#/plan" data-nav="plan"><small>04</small>한 장 강의안</a>
+      <a href="#/manual" data-nav="manual"><small>05</small>사용 설명서</a>
+      <a href="#/mystore" data-nav="mystore"><small>06</small>내 매장 설정</a>
+    </nav>
+    <div class="tools">
+      <button class="chip" id="bigToggle" aria-pressed="false" title="프로젝터용 큰 글씨">큰 글씨</button>
+      <button class="chip" id="themeToggle" aria-pressed="false">밝은 화면</button>
+    </div>
+  </div>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="sitefoot"><div class="wrap"><span>마케디언캠프 · 국민대학교 피부미용 전공 창업컨설팅 특강</span><span>정부지원사업·서비스 정보는 2026-12-19 기준. 공고와 공식 안내로 다시 확인하세요.</span></div></footer>
+<div id="status" role="status" aria-live="polite"></div>
+
+<script>
+/* ===================== 설정 (강사가 직접 바꾸는 곳) ===================== */
+const CONFIG = {
+  instructor: '영현쌤',
+  org: '마케디언캠프',
+  classDate: '12.20',            // 강의 날짜 표기
+  classTitle: 'AI로 여는 내 피부관리실',
+  pickleInvite: '',              // 피클 초대 링크가 있으면 넣으세요 (예: https://pickle.com/i/xxxx)
+};
+
+/* 기본 예시 매장 (학생이 '내 매장 설정'에서 바꾸면 모든 프롬프트에 반영) */
+const SAMPLE = {
+  매장: '라온스킨(가칭)',
+  지역: '서울 성북구 정릉동, 국민대 앞',
+  형태: '예약제 1인 피부관리실',
+  주력: '트러블 피부 진정·수분 관리',
+  타깃: '피부 트러블이 고민인 20대 대학생·사회초년생 여성',
+  강점: '피부미용 전공, 1:1 홈케어 코칭, 학생 가격',
+  가격: '1회 4~6만 원, 5회 관리권'
+};
+const FIELDS = [
+  ['매장','매장 이름(가칭)','예: 라온스킨'],
+  ['지역','지역(동네)','예: 서울 성북구 정릉동, 국민대 앞'],
+  ['형태','운영 형태','예: 예약제 1인 피부관리실 / 숍인숍 / 출장 관리'],
+  ['주력','주력 관리','예: 트러블 피부 진정·수분 관리'],
+  ['타깃','처음 생각한 타깃','예: 피부 트러블이 고민인 20대 대학생'],
+  ['강점','나만의 강점','예: 피부미용 전공, 홈케어 코칭, 늦은 시간 예약'],
+  ['가격','가격대','예: 1회 4~6만 원, 5회 관리권']
+];
+
+/* ===================== AI 도구 ===================== */
+const TOOLS = {
+  pickle:{name:'피클',cls:'t-pickle',role:'휴대폰 속 AI 비서',desc:'여러 사이트를 직접 돌아다니며 조사·비교·정리. 전화·예약·주문도 하지만 수업에서는 조사까지만.',url:'https://www.pickle.com/ko'},
+  gpt:{name:'ChatGPT',cls:'t-gpt',role:'아이디어 확장 + 이미지',desc:'페르소나, 콘텐츠 캘린더처럼 넓게 펼치는 일과 커버 이미지 생성.',url:'https://chatgpt.com'},
+  google:{name:'구글',cls:'t-google',role:'제미나이 · NotebookLM · Flow',desc:'검색 기반 정리(제미나이), 공고문 읽기(NotebookLM), 영상 소스 만들기(Flow).',url:'https://gemini.google.com'},
+  claude:{name:'클로드',cls:'t-claude',role:'긴 글을 논리적으로',desc:'브랜드 문장, 영상 대본, 사업계획서처럼 구조와 말투가 중요한 글.',url:'https://claude.ai'},
+  modu:{name:'모두의 AI',cls:'t-modu',role:'정부 무료 AI',desc:'2026-12-15 출시. 카카오 톡톡박사·SKT 에이닷올·KT 이음큐브. 맞춤 정부 혜택 찾기.',url:'https://ai4all.go.kr'},
+  edit:{name:'편집 앱',cls:'t-edit',role:'CapCut · Edits',desc:'컷 편집, 자동 자막, 앱 제공 음원으로 세로 영상 완성.',url:'https://www.capcut.com'}
+};
+const tag = k => `<span class="tag ${TOOLS[k].cls}"><i></i>${TOOLS[k].name}</span>`;
+
+/* ===================== 120분 커리큘럼 + 핵심 내용 ===================== */
+const TIMELINE = [
+ {time:'00–05', title:'오프닝: 기술은 손에, 홍보는 AI에게', tools:[], labs:[],
+  goal:'오늘의 결과물 7가지와 규칙 하나를 약속합니다.',
+  ask:'매장이 없어도 괜찮을까요? 오늘은 가상 매장 “라온스킨”으로 같이 연습하고, 원하는 사람은 내 아이디어로 바꿉니다.',
+  points:["오늘은 듣는 수업이 아니라 만드는 수업","피부미용 창업이 어려운 이유: 기술보다 “아무도 모르는 가게”","결과물 7가지: 경쟁 매장 표 · 페르소나 · 브랜드 한 줄 · 채널 문구 · 4주 캘린더 · 릴스 1편 · PSST 1장","가상 매장 “라온스킨”으로 연습, 내 아이디어는 “내 매장 설정”에 입력","규칙: AI가 준 숫자와 사실은 원문에서 한 번 더 확인"]},
+ {time:'05–13', title:'PART 1. 창업 지도와 AI 5종의 역할', tools:['pickle','gpt','google','claude','modu'], labs:[],
+  goal:'1인 관리실 창업 순서와 단계별로 어떤 AI를 쓰는지 한눈에 봅니다. 도구 로그인도 확인합니다.',
+  ask:'AI에게 일 맡기는 4단계: 상황과 자료 말하기 → 첫 결과 보기 → 한 번 더 요청 → 원본과 대조.',
+  points:["창업 순서: 시장 조사 → 고객 → 브랜드 → 채널 → 콘텐츠 → 영상 → 자금","피클: 여러 사이트 조사·정리 / ChatGPT: 아이디어 확장·이미지 / 클로드: 긴 글·대본·계획서","구글: 제미나이(정리) · NotebookLM(공고문 읽기) · Flow(영상 소스)","모두의 AI(2026-12-15 출시): 톡톡박사 · 에이닷올 · 이음큐브, 맞춤 정부 혜택 찾기","맡기는 4단계: 상황·자료 말하기 → 첫 결과 보기 → 한 번 더 요청 → 원본과 대조","도구 로그인 확인 1분, 안 되는 도구는 실습별 “막혔을 때 대안”으로","창업 5단계: 미용사(피부) 면허 → 위생교육 3시간 → 입지(제1종 근린생활시설)·시설 → 영업신고(구청) → 사업자등록(세무서)"]},
+ {time:'13–25', title:'PART 2. 우리 동네 시장 조사', tools:['pickle'], labs:[1],
+  goal:'경쟁 매장 10곳의 주력·가격·리뷰를 표로 만들고, 내 가게가 들어갈 “빈틈” 하나를 고릅니다.',
+  ask:'우리 동네에서 아무도 안 하는 것은 무엇인가요?',
+  points:["가격·리뷰를 모르고 정하면 감으로 하는 장사","부탁의 3요소: 찾을 것 · 받을 형식(표) · 하지 말 것(전화·예약 금지)","손님인 척 가격 문의(위장 문의)는 하지 않기","표의 링크 2~3개를 직접 열어 가격·리뷰 수 대조","“빈틈 3가지” 중 1개 = 내 가게의 존재 이유","피클 한도는 매일 새벽 4시 초기화, 안 되면 제미나이·ChatGPT"]},
+ {time:'25–35', title:'PART 3. 내 첫 고객, 페르소나 한 명', tools:['gpt'], labs:[2],
+  goal:'“20~30대 여성”이 아니라 이름·하루·고민·망설임이 있는 한 사람을 정합니다.',
+  ask:'옆 사람에게 내 고객을 30초 동안 소개할 수 있나요?',
+  points:["“20~30대 여성”은 타깃이 아니다","페르소나 = 이름 · 하루 일과 · 피부 고민 · 지금 해결책 · 망설이는 이유","실습 1 조사표를 함께 넣을수록 우리 동네 이야기가 나온다","통계처럼 보이는 숫자 금지, 추측은 (가정)으로 표시","검증: 옆 사람에게 30초 소개, 막히는 곳이 빈 정보"]},
+ {time:'35–50', title:'PART 4. 브랜드 한 줄과 채널 세팅', tools:['claude','google'], labs:[3,4],
+  goal:'매장 이름·포지셔닝 한 줄을 정하고, 인스타·네이버 플레이스·유튜브·카카오톡 채널 프로필 문구를 완성합니다.',
+  ask:'“OO한 사람을 위한 OO 관리실” 한 줄로 말할 수 있나요?',
+  points:["포지셔닝 한 줄: “OO한 사람을 위한 OO 관리실”","금지 표현: 치료 · 완치 · 재생 · 흉터 제거 · 처방, 효과 단정","이름 확인: 키프리스 상표 + 네이버 지도 같은 상호","채널: 검색 = 네이버 플레이스·블로그 / 구경 = 인스타·유튜브 쇼츠 / 대화 = 카카오톡 채널","인스타 소개글 150자 이내, 프로페셔널 계정으로 전환","오늘은 문구 확정, 계정 개설은 수업 뒤"]},
+ {time:'50–58', title:'PART 5. 마케팅 콘텐츠 기획: 4주 캘린더', tools:['gpt'], labs:[5],
+  goal:'정보·과정·사람·증거 4축으로 4주치 콘텐츠를 미리 짭니다.',
+  ask:'이번 주에 실제로 찍을 콘텐츠 1개는 무엇인가요?',
+  points:["콘텐츠 4축: 정보 40 · 과정 30 · 사람 20 · 증거 10","증거(전후·후기): 고객 동의, 효과 단정 금지, 협찬은 대가 표시","손님은 “과정”을 볼 때 더 신뢰한다","매장이 없어도: 학교 실습실 · 내 화장대 · 손등으로 촬영","이번 주에 찍을 콘텐츠 1개에 별표"]},
+ {time:'58–65', title:'휴식 7분', tools:[], labs:[],
+  goal:'편집 앱 설치, 자연광 드는 촬영 자리 찾기.',
+  ask:'CapCut 또는 인스타그램 Edits 앱이 깔려 있나요?',
+  points:["CapCut 또는 인스타그램 Edits 앱 설치","자연광 드는 촬영 자리 찾아 두기"]},
+ {time:'65–78', title:'PART 6. 쇼츠·릴스 30초 대본', tools:['claude'], labs:[6],
+  goal:'훅 3초 → 문제 → 과정 → 팁 → 행동 유도 구조로 30초 대본 3종을 만들고 15초로 줄입니다.',
+  ask:'첫 3초에 손가락을 멈추게 할 한 문장은 무엇인가요?',
+  points:["첫 3초에 손가락을 멈추게 한다","30초 구조: 0~3 훅 / 3~10 문제 / 10~22 해결·과정 / 22~27 팁 / 27~30 행동 유도","훅 3패턴: 질문형 · 반전형 · 장면 먼저형 (효과 단정 훅은 피하기)","고객 얼굴 없이 손·도구·제품 클로즈업","자막은 한 줄 15자 이내, 15초 3컷 버전으로 압축"]},
+ {time:'78–93', title:'PART 7. 영상 제작: 촬영 + AI 소스 + 편집', tools:['gpt','google','edit'], labs:[7],
+  goal:'직접 찍은 손 클로즈업 3컷 + AI 분위기 컷 + 커버 이미지로 15초 릴스 한 편을 완성합니다.',
+  ask:'AI 장면을 “실제 매장·실제 결과”처럼 쓰지 않았나요?',
+  points:["재료 3가지: 직접 찍은 영상 + AI 분위기 컷 + 커버 이미지","촬영: 세로 · 창가 자연광 · 렌즈 닦기 · 컷당 5초 × 3컷","커버는 위쪽 1/3 여백, 제목 글자는 편집 앱에서 넣기","Flow는 무료도 하루 50 크레딧, 영상 생성이 안 되면 이미지 줌 인으로 대체","AI 장면을 실제 매장·실제 결과처럼 쓰지 않기, AI 정보 표시","편집: 컷 배치 → 자동 자막 → 앱 제공 음원 → 1080×1920 내보내기"]},
+ {time:'93–100', title:'PART 8. 정부지원사업 찾기', tools:['modu','google'], labs:[8],
+  goal:'2027년 달라지는 창업 지원 흐름을 알고, 모두의 AI로 내 조건에 맞는 사업을 찾아 공고 원문까지 확인합니다.',
+  ask:'찾은 사업의 대상·신청 기간·제외 조건을 공고 원문에서 확인했나요?',
+  points:["정부지원사업 = 갚지 않아도 되는 돈","2027년: 예비창업패키지 별도 예산 없음 → 모두의 창업으로 통합 흐름","모두의 창업: 연령·학력·경력 제한 없음, 2027년 2만 명 규모 계획, 3기 아이디어 심사 1분기 계획(공고 전)","톡톡박사(ai4all.kakao.com → 시작하기) 혜택알리미로 찾기, 개인정보는 넣지 않기","소상공인 쪽: 혁신 소상공인 창업지원(옛 신사업창업사관학교)·로컬트랙은 소상공인24에서 확인","예비창업자로 낼 계획이면 사업자등록은 공고 확인 뒤에","공고 원문에서 대상 · 신청 기간 · 제외 조건 확인","2026년 지원서에는 30~60초 숏폼 첨부 가능 → 릴스 실력이 지원서 무기"]},
+ {time:'100–113', title:'PART 9. 사업계획서 PSST 1장', tools:['google','claude','gpt'], labs:[9],
+  goal:'오늘 만든 결과물을 PSST(문제 인식·실현 가능성·성장 전략·팀 구성) 1페이지 요약으로 묶고, AI 평가위원 피드백을 받습니다.',
+  ask:'내가 주지 않은 숫자가 계획서에 들어가 있지 않나요?',
+  points:["PSST = 문제 인식 · 실현 가능성 · 성장 전략 · 팀 구성 = 평가 4항목","오늘 결과물 → PSST: 조사·페르소나 = 문제 / 채널·콘텐츠·영상 = 실현 / 경쟁 비교·가격 = 성장 / 전공·자격 = 팀","NotebookLM: 공고문의 평가 항목 · 분량 제한 · 제외 대상 정리","클로드: 내가 주지 않은 숫자는 [확인 필요]로 비우기","ChatGPT: 평가위원 역할로 점수 · 감점 이유 · 보완 질문","대필·표절은 선정 취소 · 환수 · 참여 제한, 최종본은 내 말로"]},
+ {time:'113–120', title:'클로징: 발표 · 30일 실행표 · Q&A', tools:[], labs:[],
+  goal:'결과물 체크, 두 명 발표, 수업 뒤 30일 동안 할 일을 정합니다.',
+  ask:'내 가게는 누구를 위한, 어떤 곳인가요?',
+  points:["결과물 7가지 체크, 단톡방이나 공유 폴더에 제출","2명 발표: 포지셔닝 한 줄 + 릴스","30일 실행표: 1주 계정 개설 / 2주 릴스 3개 / 3주 고객 인터뷰 10명 / 4주 지원사업 준비","교안 주소는 계속 열어 두고 프롬프트 다시 쓰기","Q&A"]}
+];
+
+/* ===================== 실습 ===================== */
+const LABS = [
+ {id:1, tool:'pickle', part:2, time:'13–25분', title:'우리 동네 경쟁 매장 10곳, 표 한 장으로',
+  before:'네이버 지도에서 피부관리실을 하나씩 눌러 가격표와 리뷰를 메모장에 옮겨 적던 일.',
+  ask:`{{지역}} 근처 피부관리실 10곳을 네이버 지도·플레이스에서 찾아서 표로 정리해줘.
+열: 매장명 / 주력 관리 / 대표 메뉴 가격 / 리뷰 수 / 리뷰에서 자주 칭찬받는 점 / 자주 나오는 불만 / 영업시간 / 링크
+가격이나 영업시간이 안 보이면 "확인 안 됨"으로 남기고 지어내지 마. 매장에 전화·문의·예약은 하지 마.
+표 아래에 {{주력}} 관점에서 이 동네에 비어 있는 틈 3가지를 근거와 함께 제안해줘.`,
+  more:'리뷰 수 상위 3곳만 골라 메뉴판 가격을 더 자세히 비교하고, 첫 방문 할인·학생 할인 여부를 열로 추가해줘. 리뷰어 이름은 표에 넣지 마.',
+  steps:[
+   ['피클 열기','휴대폰에서 피클 앱을 열고 새 대화를 시작해요. 앱이 없으면 아래 “막혔을 때 대안”으로 바로 넘어가요.'],
+   ['첫 부탁 보내기','“첫 부탁 복사”를 눌러 붙여넣고 보내요. 피클이 어떤 사이트를 여는지 화면으로 지켜봐요.'],
+   ['원본과 대조','표의 링크 2~3개를 직접 열어 가격·리뷰 수가 맞는지 확인해요. 틀린 칸은 고쳐 적어요.'],
+   ['빈틈 하나 고르기','“비어 있는 틈 3가지” 중 내가 제일 잘할 수 있는 1개에 표시해요. 다음 실습 재료예요.']
+  ],
+  fallback:'피클 미설치·사용량 소진(매일 새벽 4시 초기화)이면 같은 부탁을 제미나이 또는 ChatGPT(검색 켜기)에 넣어요. 지도 접근이 막히면 네이버 지도 앱에서 직접 5곳만 보고 표를 채워요.',
+  materials:[['네이버 지도','https://map.naver.com'],['피클','https://www.pickle.com/ko'],['제미나이(대안)','https://gemini.google.com']],
+  output:'경쟁 매장 비교표 10행 + 동네의 빈틈 3가지',
+  check:'가격·리뷰 수는 원문 링크와 대조해요. 전화 문의·예약은 하지 않아요(위장 문의 금지). 개인 리뷰어 이름·사진은 옮기지 않아요.',
+  example:`[예시 · 가상 데이터]
+| 매장 | 주력 | 대표 가격 | 리뷰 | 칭찬 | 불만 |
+| A스킨 | 여드름 관리 | 7만 원 | 312 | 꼼꼼한 압출 | 예약 어려움 |
+| B에스테틱 | 리프팅·윤곽 | 9만 원 | 128 | 시설 깔끔 | 가격 부담 |
+| C피부샵 | 수분·진정 | 5.5만 원 | 87 | 친절 | 주말만 영업 |
+빈틈 ① 평일 밤 9시 이후 관리 없음 ② 홈케어 코칭까지 해 주는 곳 없음 ③ 학생 가격 회원권 없음`},
+ {id:2, tool:'gpt', part:3, time:'25–35분', title:'내 첫 고객 한 명, 페르소나로 그리기',
+  before:'“20~30대 여성”처럼 넓게 잡아 놓고, 누구에게 말하는지 모른 채 홍보글을 쓰던 일.',
+  ask:`나는 {{지역}}에서 {{형태}} 창업을 준비하는 피부미용 전공 학생이야.
+주력은 {{주력}}, 생각하는 타깃은 {{타깃}}, 가격대는 {{가격}}이야.
+아래 경쟁 매장 조사표를 참고해서 고객 페르소나 3명을 만들어줘.
+각각: 가명·나이·직업 / 하루 일과 / 피부 고민 / 지금 쓰는 해결책과 불만 / 관리실 고르는 기준 / 주로 보는 SNS와 시간대 / 예약을 망설이게 하는 이유 / 예약하게 만드는 한마디
+표로 정리하고, 통계처럼 보이는 숫자는 만들지 마. 추측은 (가정)이라고 표시해.
+마지막에 1인 매장이 가장 먼저 잡아야 할 1명을 이유와 함께 추천해줘.
+
+[실습 1 조사표 붙여넣기]`,
+  more:'추천한 페르소나가 인스타에서 “저장”하고 싶어 할 콘텐츠 10개와, 이 사람이 싫어할 광고 표현 5개를 알려줘.',
+  steps:[
+   ['부탁 + 조사표 붙여넣기','ChatGPT 새 대화에 첫 부탁을 붙여넣고, 맨 아래에 실습 1 표를 그대로 붙여요.'],
+   ['한 명 고르기','AI 추천과 별개로, 내가 가장 잘 이해하는 한 명을 골라요.'],
+   ['30초 소개','옆 사람에게 그 고객을 30초 동안 소개해요. 막히는 부분이 비어 있는 정보예요.'],
+   ['한 번 더 요청','저장하고 싶은 콘텐츠 10개를 받아 페르소나를 선명하게 만들어요.']
+  ],
+  fallback:'ChatGPT가 안 되면 클로드나 제미나이에 같은 부탁을 넣어요. 조사표가 없으면 “[실습 1 조사표]” 줄을 지우고 보내요.',
+  materials:[['ChatGPT','https://chatgpt.com'],['구글 설문지(검증 인터뷰용)','https://docs.google.com/forms']],
+  output:'페르소나 3명 표 + 선택한 1명 + 저장 콘텐츠 10개',
+  check:'통계·수치가 만들어지지 않았는지 봐요. 실제 친구·지인 3명에게 “이 사람 같은 고민 있어?”라고 물어 검증할 계획을 적어요.',
+  example:`[예시]
+지은(가명) · 22세 · 대학교 3학년
+하루: 9시 수업 → 카페 아르바이트 → 밤 11시 과제
+고민: 시험 기간마다 턱·입 주변 트러블, 진정이 오래 걸림
+지금 해결책: 올리브영 진정 크림, 피부과는 비싸고 대기 길어 망설임
+망설임: “관리실은 비싸고 강매할 것 같아”
+예약하게 만드는 한마디: “1회만 받아도 집에서 할 루틴까지 알려드려요”`},
+ {id:3, tool:'claude', part:4, time:'35–42분', title:'매장 이름과 브랜드 한 줄 만들기',
+  before:'예쁜 이름부터 짓고, 정작 “누구를 위한 어떤 가게인지”는 말로 설명하지 못하던 일.',
+  ask:`아래 페르소나 한 명을 위한 {{형태}} 브랜드를 만들고 싶어. 나의 강점은 {{강점}}이야.
+1) 매장 이름 후보 5개: 발음 쉽고, 검색했을 때 겹침이 적을 것. 각 이름의 뜻
+2) 이름별 슬로건 1줄
+3) 브랜드 말투 원칙 3가지: 쓰는 말 / 안 쓰는 말 예시
+4) 포지셔닝 문장 1줄: "OO한 사람을 위한 OO 관리실" 형식. 경쟁 매장과 다른 점이 드러나게
+의료 행위로 오해할 수 있는 표현(치료, 완치, 재생, 흉터 제거, 처방 등)과 효과를 단정하는 표현은 쓰지 마.
+이름마다 "상표·상호 검색 필요"라고 표시해줘.
+
+[실습 2 페르소나 붙여넣기]`,
+  more:'고른 이름으로 로고 방향 3가지(글자형·심볼형·손글씨형)와 브랜드 컬러 3개(HEX 코드)를 제안해줘.',
+  steps:[
+   ['부탁 + 페르소나','클로드 새 대화에 첫 부탁과 실습 2에서 고른 페르소나를 붙여넣어요.'],
+   ['이름 하나 고르기','소리 내어 읽어 보고, 친구가 한 번에 받아 적을 수 있는 이름을 골라요.'],
+   ['상표·상호 검색','키프리스에서 상표를, 네이버 지도에서 같은 이름의 관리실을 검색해요.'],
+   ['포지셔닝 한 줄 확정','“OO한 사람을 위한 OO 관리실” 문장을 소리 내어 읽고 확정해요.']
+  ],
+  fallback:'클로드 무료 사용량이 끝나면 ChatGPT에 같은 부탁을 넣어요. 키프리스 검색이 어려우면 네이버 검색만이라도 해요.',
+  materials:[['클로드','https://claude.ai'],['키프리스 상표 검색','https://www.kipris.or.kr'],['네이버 지도','https://map.naver.com']],
+  output:'매장 이름 1개 + 슬로건 + 말투 원칙 + 포지셔닝 한 줄',
+  check:'금지 표현(치료·완치·재생·흉터 제거 등)이 없는지 봐요. 상표·상호 중복은 직접 검색해서 확인해요. 실제 사업자 등록 전에는 전문가 확인을 권해요.',
+  example:`[예시]
+이름: 라온스킨 (라온 = “즐거운”의 옛말)
+슬로건: 시험 기간에도, 피부는 편안하게
+말투: 쓰는 말 “진정·편안·루틴” / 안 쓰는 말 “완벽 제거·즉시 효과”
+포지셔닝: 시험 기간 트러블이 걱정인 대학생을 위한, 홈케어까지 봐주는 1인 진정 관리실`},
+ {id:4, tool:'google', part:4, time:'42–50분', title:'채널 세팅: 인스타·플레이스·블로그·유튜브·카톡',
+  before:'계정부터 만들어 놓고, 소개글·키워드·자동응답을 매번 즉흥으로 채우던 일.',
+  ask:`아래 브랜드 정리로 채널을 세팅하려고 해. 매장: {{매장}}, 지역: {{지역}}, 주력: {{주력}}.
+1) 인스타그램: 사용자 이름(@) 후보 5개, 프로필 이름(검색 키워드 포함), 소개글 3안(각 150자 이내, 글자 수 표시), 하이라이트 5개 이름
+2) 네이버 스마트플레이스: 업체 소개 문구, 대표 키워드 5개, 메뉴·가격 표기 예시
+3) 유튜브: 채널 이름, 핸들 후보 3개, 채널 설명(쇼츠 중심)
+4) 카카오톡 채널: 첫 인사 메시지, 자주 묻는 질문 자동응답 3개(가격·위치·예약 방법)
+5) 네이버 블로그: 블로그 이름, 소개글, 검색 키워드를 넣은 첫 글 주제 3개
+지역명과 주력 관리가 검색에 걸리게 쓰고, 의료 효과를 단정하는 표현은 쓰지 마.
+
+[실습 3 브랜드 정리 붙여넣기]`,
+  more:'인스타 첫 9개 게시물(3×3 그리드) 구성안을 만들어줘. 첫 화면에서 가게 정체성이 보이도록.',
+  steps:[
+   ['제미나이에 부탁','제미나이 새 대화에 첫 부탁과 실습 3 결과를 붙여넣어요.'],
+   ['글자 수 확인','인스타 소개글 150자 제한을 넘지 않는지 세어 봐요.'],
+   ['아이디 중복 확인','인스타·유튜브에서 사용자 이름이 비어 있는지 직접 검색해요.'],
+   ['개설은 집에서','오늘은 문구를 확정하고, 계정 개설·프로페셔널 계정 전환은 수업 뒤에 해요.']
+  ],
+  fallback:'제미나이가 안 되면 ChatGPT나 클로드에 같은 부탁을 넣어요. 해외 손님까지 생각하면 구글 비즈니스 프로필도 함께 준비해요.',
+  materials:[['제미나이','https://gemini.google.com'],['네이버 스마트플레이스','https://new.smartplace.naver.com'],['네이버 블로그','https://section.blog.naver.com'],['카카오톡 채널','https://business.kakao.com'],['구글 비즈니스 프로필','https://business.google.com']],
+  output:'인스타·플레이스·블로그·유튜브·카톡 채널 문구 세트 + 첫 9칸 구성안',
+  check:'소개글 첫 줄에 포지셔닝 한 줄이 들어갔는지, 예약 방법(링크·카톡)이 분명한지 봐요. 실제 영업 전에는 플레이스 등록을 하지 않아요.',
+  example:`[예시 · 인스타 소개글]
+시험 기간에도 편안한 피부 | 정릉 1인 진정 관리실
+트러블 진정·수분 관리 + 집에서 할 루틴까지
+예약제 · 평일 21시까지
+↓ 카톡으로 예약 문의`},
+ {id:5, tool:'gpt', part:5, time:'50–58분', title:'4주 콘텐츠 캘린더 짜기',
+  before:'계정을 만들고 나서 매일 “오늘 뭐 올리지?”를 고민하다 결국 멈추던 일.',
+  ask:`아래 페르소나와 브랜드 말투로 {{매장}}의 4주 인스타·쇼츠 콘텐츠 캘린더를 표로 만들어줘.
+- 주 3회: 릴스 2개 + 캐러셀 1개
+- 4축 비율: 정보(피부 상식·홈케어) 40% / 과정(관리하는 손·도구·소리) 30% / 사람(원장 일상·철학) 20% / 증거(후기) 10%
+- 열: 주차 / 요일 / 형식 / 축 / 제목(첫 3초 훅 문구) / 핵심 메시지 1줄 / 내가 실제로 찍을 장면 / 행동 유도(저장·DM·예약)
+의료 효과를 단정하는 표현은 쓰지 말고, 전후 사진·후기가 필요한 칸에는 "고객 동의 필요"라고 표시해.
+
+[페르소나 + 브랜드 한 줄 붙여넣기]`,
+  more:'이 중 촬영이 쉬운 순서로 5개를 고르고, 매장이 아직 없어도 찍을 수 있는 대안 촬영법(실습실·화장대·손등)을 써줘.',
+  steps:[
+   ['부탁 보내기','ChatGPT에 첫 부탁과 페르소나·브랜드 한 줄을 붙여넣어요.'],
+   ['4축 비율 확인','정보·과정·사람·증거가 4:3:2:1에 가까운지 봐요.'],
+   ['대안 촬영법 요청','“한 번 더” 요청으로 매장 없이 찍는 방법을 받아요.'],
+   ['별표 하나','이번 주에 실제로 찍을 1개에 별표. 실습 6의 대본 재료예요.']
+  ],
+  fallback:'표가 깨지면 “구글 시트에 붙여넣을 수 있게 탭으로 구분해줘”라고 다시 요청해요. 구글 시트에 붙여 두면 계속 쓰기 좋아요.',
+  materials:[['ChatGPT','https://chatgpt.com'],['구글 시트','https://sheets.google.com']],
+  output:'4주 × 주 3회 = 12개 콘텐츠 캘린더 + 이번 주 촬영 1개',
+  check:'후기·전후 콘텐츠에 동의 표시가 있는지 봐요. 체험단·협찬 후기를 쓸 때는 대가를 받았다는 사실을 밝혀야 해요.',
+  example:`[예시]
+1주 화 | 릴스 | 과정 | “관리실에서 제일 먼저 하는 것” | 진정은 클렌징부터 | 화장솜 적시는 손 | 저장
+1주 목 | 캐러셀 | 정보 | 시험 기간 트러블 루틴 5단계 | 잠·세안·보습 | 텍스트 카드 | 저장
+1주 토 | 릴스 | 사람 | “전공생이 1인 관리실을 준비하는 이유” | 내 이야기 | 실습실 브이로그 | 팔로우`},
+ {id:6, tool:'claude', part:7, time:'65–78분', title:'쇼츠·릴스 30초 대본 3종',
+  before:'일단 찍고 나서 “무슨 말을 넣지?”를 고민하느라 촬영이 두세 번 반복되던 일.',
+  ask:`아래 주제로 {{매장}}의 30초 세로 영상 대본을 3가지 버전으로 써줘: ① 공감형 ② 정보형 ③ 과정 ASMR형.
+구조: 0~3초 훅 / 3~10초 문제 / 10~22초 해결·과정 / 22~27초 팁 / 27~30초 행동 유도
+표로: 시간(초) / 화면(무엇을 찍는지, 손·도구·제품 위주) / 화면 자막(한 줄 15자 이내) / 내레이션
+고객 얼굴 없이 촬영할 수 있게 하고, 버전마다 첫 3초 훅 문구를 3개씩 제안해줘.
+효과를 단정하거나 의료 행위처럼 보이는 표현은 쓰지 마.
+마지막에 캡션(해시태그 5개 이내)과 고정 댓글 문구도 써줘.
+
+주제: [실습 5에서 별표 친 콘텐츠]`,
+  more:'가장 좋은 버전 1개를 골라 15초로 줄여줘. 컷은 3개, 각 5초. 자막만으로도 이해되게.',
+  steps:[
+   ['주제 넣기','실습 5에서 별표 친 콘텐츠를 “주제:” 뒤에 붙여요.'],
+   ['훅 고르기','버전별 훅 9개 중 내가 실제로 말할 수 있는 1개를 골라요.'],
+   ['15초로 줄이기','“한 번 더” 요청으로 3컷 15초 버전을 받아요.'],
+   ['촬영 목록 만들기','15초 대본의 “화면” 칸 3개를 촬영 목록으로 메모해요.']
+  ],
+  fallback:'클로드가 안 되면 ChatGPT에 같은 부탁을 넣어요. 대본이 길면 “자막은 한 줄 15자, 문장은 짧게”를 다시 말해요.',
+  materials:[['클로드','https://claude.ai']],
+  output:'30초 대본 3종 + 훅 9개 + 15초 확정 대본 + 촬영 목록',
+  check:'자막이 한 줄 15자를 넘지 않는지, 효과 단정 표현이 없는지 봐요. 음악·효과음 저작권은 편집 앱 제공 음원으로 해결해요.',
+  example:`[예시 · 15초]
+0–5초 | 화장솜을 토너에 적시는 손 | 시험 기간 트러블, 세안부터 | “시험 기간마다 턱에 뭐 나는 사람?”
+5–10초 | 손바닥으로 지그시 누르는 손 | 문지르지 말고 눌러요 | “세게 문지르면 더 예민해질 수 있어요”
+10–15초 | 진정 크림을 손등에 톡톡 | 저장하고 따라 해요 | “루틴이 궁금하면 저장!”`},
+ {id:7, tool:'google', extra:['gpt','edit'], part:8, time:'78–93분', title:'15초 릴스 완성: 촬영 + AI 소스 + 편집',
+  before:'영상 하나 만들려고 촬영·이미지·편집 앱을 오가며 반나절을 쓰던 일.',
+  ask:`[ChatGPT 이미지 · 커버]
+9:16 세로 릴스 커버 이미지를 만들어줘. 밝은 자연광의 미니멀한 1인 피부관리실, 화이트·베이지·로즈 톤, 정돈된 관리 베드와 화장품 트레이, 사람 얼굴 없음. 위쪽 1/3은 제목을 넣을 빈 여백으로 남기고, 글자·로고·실제 브랜드 제품은 넣지 마.
+
+[구글 Flow 또는 제미나이 · 분위기 영상]
+따뜻한 오후 햇살이 얇은 커튼 사이로 들어오는 조용한 피부관리실. 스티머에서 김이 은은하게 올라오고, 접힌 수건과 관리 베드가 보인다. 사람 없음. 카메라는 천천히 앞으로 다가간다. 세로 9:16, 5초, 차분하고 깨끗한 분위기.`,
+  more:'커버 이미지를 같은 톤으로 2장 더 만들어줘: 하나는 손이 화장솜을 든 클로즈업, 하나는 화장대 위 스킨케어 제품 플랫레이(브랜드 로고 없음).',
+  steps:[
+   ['손 클로즈업 3컷 촬영','세로, 창가 자연광, 렌즈 닦기. 컷당 5초. 실습 6 촬영 목록대로 찍어요.'],
+   ['커버 이미지 만들기','ChatGPT에 [커버] 부탁을 넣어 9:16 이미지를 받아요.'],
+   ['분위기 컷 만들기','구글 Flow 또는 제미나이 앱의 영상 만들기에 [분위기 영상] 부탁을 넣어요. 안 되면 이미지 1장으로 대신해요.'],
+   ['편집하고 내보내기','CapCut 또는 Edits: 컷 배치 → 자동 자막 → 앱 제공 음원 → 커버 지정 → 1080×1920으로 내보내요.']
+  ],
+  fallback:'Flow는 무료 계정도 하루 50 크레딧이 있지만 모델에 따라 금방 소진돼요. 영상 생성이 안 되거나 대기가 길면, 이미지 1장을 편집 앱에서 천천히 확대(줌 인)하는 효과로 대신해요. 자동 자막이 틀리면 직접 고쳐요.',
+  materials:[['ChatGPT','https://chatgpt.com'],['구글 Flow','https://labs.google/fx/ko/tools/flow'],['제미나이','https://gemini.google.com'],['CapCut','https://www.capcut.com']],
+  output:'15초 세로 릴스 1편(1080×1920) + 커버 이미지',
+  check:'AI 장면을 실제 매장·실제 관리 결과처럼 쓰지 않아요. 올릴 때 AI 생성 정보 표시를 켜요. 다른 사람 손·얼굴이 나오면 동의를 받아요. 오늘 실제 게시는 선택이에요.',
+  example:`[예시 · 편집 순서]
+0–2초  AI 분위기 컷(관리실 햇살) + 큰 제목 “시험 기간 트러블, 세안부터”
+2–7초  내가 찍은 컷 1 · 화장솜 적시는 손
+7–12초 컷 2 · 지그시 누르는 손
+12–15초 컷 3 · 손등에 톡톡 + “저장하고 따라 해요”`},
+ {id:8, tool:'modu', extra:['google'], part:9, time:'93–100분', title:'모두의 AI로 내게 맞는 창업 지원 찾기',
+  before:'정부 사이트 여러 곳을 돌며 공고 제목만 보다가, 내가 대상인지도 모른 채 마감을 놓치던 일.',
+  ask:`나는 {{지역}}에 있는 대학교에 다니는 학생이고, 사업자등록은 아직 없어.
+졸업 후 {{형태}}({{주력}}) 창업을 준비하고 있어.
+지금 신청할 수 있거나 곧 열릴 창업 지원 사업과 청년 지원 혜택을 찾아줘.
+표로: 사업 이름 / 운영 기관 / 대상 / 지원 내용 / 신청 시기 / 공식 링크
+확실하지 않은 정보는 "확인 필요"라고 표시해줘.`,
+  more:'이 중 예비창업자인 대학생이 가장 먼저 준비할 사업 2개를 골라, 지금부터 신청 전까지 준비할 서류와 할 일을 순서대로 알려줘.',
+  steps:[
+   ['톡톡박사 열기','휴대폰: ai4all.kakao.com에서 “톡톡박사 시작하기”를 누르면 카카오톡으로 바로 열려요. PC: 카카오계정으로 로그인. 만 14세 이상, 앱 설치 필요 없어요.'],
+   ['첫 부탁 보내기','첫 부탁을 붙여넣어요. 주민등록번호·연락처 같은 개인정보는 넣지 않아요.'],
+   ['공고 원문 확인','결과 중 1개를 골라 K-Startup·기업마당·모두의 창업에서 공고 원문을 찾아요.'],
+   ['세 가지 체크','대상 · 신청 기간 · 제외 조건을 원문에서 확인해 메모해요.']
+  ],
+  fallback:'톡톡박사가 응답하지 않으면 SKT 에이닷올(1532-1000 문자)이나 KT 이음큐브를 써요. 그래도 안 되면 같은 부탁을 제미나이에 넣고, 결과는 반드시 기업마당에서 확인해요.',
+  materials:[['톡톡박사 시작하기','https://ai4all.kakao.com/pages/intro'],['모두의 AI','https://ai4all.go.kr'],['모두의 창업','https://www.modoo.or.kr'],['K-Startup','https://www.k-startup.go.kr'],['기업마당','https://www.bizinfo.go.kr'],['소상공인24','https://www.sbiz24.kr']],
+  output:'내 조건에 맞는 지원사업 표 + 공고 원문으로 확인한 1개(대상·기간·제외 조건)',
+  check:'AI가 알려 준 날짜·금액은 공고 원문과 다를 수 있어요. 2027년 공고는 아직 나오지 않은 것이 많으니 “예정”과 “확정”을 구분해요.',
+  example:`[예시 · 결과를 받은 뒤 확인한 메모]
+모두의 창업(중소벤처기업부) · 예비창업자도 신청 가능 · 2027년 3기 1분기 아이디어 심사 계획(공고 전)
+→ 원문 확인: modoo.or.kr 공고 게시 후 대상·제외 조건 다시 보기
+초기창업패키지 · 업력 3년 이내 창업기업 대상 → 나는 아직 해당 없음`,
+  gov:true},
+ {id:9, tool:'claude', extra:['google','gpt'], part:10, time:'100–113분', title:'사업계획서 PSST 1장 + AI 평가위원 피드백',
+  before:'빈 한글 양식을 열어 놓고 “문제 인식”부터 막혀 며칠을 보내던 일.',
+  ask:`오늘 만든 자료로 정부지원사업 사업계획서(PSST) 1페이지 요약을 써줘. 매장: {{매장}}, 지역: {{지역}}.
+- 창업 아이템명: 기술·기능·서비스가 한 줄에 보이게
+- 1. 문제 인식: 실습 1 조사표와 페르소나를 근거로, 고객이 겪는 문제와 지금 대안의 한계
+- 2. 실현 가능성: 6개월 안에 만들 결과물, 월별 추진 일정, 사업비를 쓸 항목(예: 재료비, 외주용역비, 광고선전비 등)
+- 3. 성장 전략: 경쟁 매장과의 차별점, 수익 모델(관리 회원권·홈케어 제품·교육 등), 1년 목표
+- 4. 팀 구성: 대표 역량({{강점}}), 앞으로 필요한 사람과 협력처
+내가 준 자료에 없는 숫자·통계·경력·수상 내역은 절대 만들지 말고 [확인 필요]로 비워 둬.
+평가위원이 읽기 쉽게 개조식으로, 항목마다 근거가 된 내 자료를 괄호로 표시해줘.
+
+[실습 1~6 결과 붙여넣기]`,
+  more:`[ChatGPT에 붙여넣기] 너는 정부 창업지원사업 서류평가위원이야. 아래 PSST 요약을 문제 인식·실현 가능성·성장 전략·팀 구성 4개 항목으로 나눠 100점 기준 점수를 매기고, 항목별 감점 이유와 보완 질문 5개를 알려줘. 칭찬보다 약점 위주로.`,
+  steps:[
+   ['공고문 읽기(NotebookLM)','NotebookLM에 공고문·양식 PDF를 올리고 “평가 항목, 분량 제한, 신청 제외 대상을 표로”라고 물어요.'],
+   ['PSST 초안(클로드)','첫 부탁 + 실습 1~6 결과를 붙여넣어 1페이지 요약을 받아요.'],
+   ['평가위원 피드백(ChatGPT)','“한 번 더”의 평가위원 부탁에 초안을 붙여 점수와 보완 질문을 받아요.'],
+   ['내 말로 다시 쓰기','[확인 필요] 칸을 직접 조사해 채우고, 문장은 내 말투로 다시 써요.']
+  ],
+  fallback:'공고문 PDF가 없으면 지난해 예비창업패키지·모두의 창업 공고를 K-Startup에서 받아 연습해요. 클로드가 안 되면 ChatGPT로 초안, 제미나이로 피드백을 받아도 돼요.',
+  materials:[['NotebookLM','https://notebooklm.google.com'],['클로드','https://claude.ai'],['ChatGPT','https://chatgpt.com'],['K-Startup 공고','https://www.k-startup.go.kr']],
+  output:'PSST 1페이지 요약 + 항목별 점수·감점 이유 + 보완 질문 5개',
+  check:'만들어진 숫자가 없는지 확인해요. 대필·다른 계획서 베끼기는 선정 취소·환수·참여 제한 대상이에요. 최종 제출본은 반드시 해당 연도 공고 양식으로 다시 써요.',
+  example:`[예시 · PSST 요약 일부]
+창업 아이템명: 홈케어 코칭이 결합된 대학생 맞춤 트러블 진정 1인 관리 서비스
+1. 문제 인식: 학교 앞 관리실 10곳 중 평일 21시 이후 운영 0곳(실습 1), 고객은 “비싸고 강매할 것 같다”는 이유로 망설임(실습 2)
+2. 실현 가능성: 1~2개월 브랜드·채널 구축, 3개월 체험 고객 [확인 필요]명 …
+4. 팀 구성: 대표 피부미용 전공, 피부미용사 자격 [확인 필요]`,
+  psst:true},
+ {id:10, tool:'pickle', part:null, bonus:true, time:'보너스', title:'피클로 “피부 타입 셀프 체크” 미니 앱 만들기',
+  before:'고객 상담 때마다 같은 질문을 반복하고, 종이 문진표를 따로 만들던 일.',
+  ask:`{{매장}} 손님용 "피부 타입 셀프 체크" 미니 앱을 만들어줘.
+- 질문 7개(세안 후 당김, 오후 유분, 트러블 빈도, 자극 반응 등), 각 3지선다
+- 결과는 건성 / 지성 / 복합성 / 민감성 4가지 중 하나로 보여주고, 타입별 홈케어 팁 3줄
+- 맨 아래에 "의학적 진단이 아닌 참고용입니다. 피부 질환이 의심되면 피부과 전문의와 상담하세요." 문구
+- 마지막 버튼: "{{매장}} 카톡으로 상담하기"(링크는 비워 둬)`,
+  more:'결과 화면 디자인을 {{매장}} 브랜드 톤(화이트·베이지·로즈)으로 바꾸고, 질문을 하나 줄여서 1분 안에 끝나게 해줘.',
+  steps:[
+   ['미니 앱 메뉴 찾기','피클에서 미니 앱 만들기가 보이면 첫 부탁을 보내요. 없으면 대화창에 그대로 보내요.'],
+   ['직접 해 보기','만들어진 앱을 내가 먼저 끝까지 풀어 봐요.'],
+   ['문구 점검','결과 문구에 효과 단정·진단 표현이 없는지 확인해요.'],
+   ['친구에게 공유','링크 공유가 되면 친구 2명에게 보내 반응을 봐요.']
+  ],
+  fallback:'피클이 안 되면 ChatGPT나 클로드에 “HTML 한 파일로 만들어줘”라고 같은 부탁을 넣어요.',
+  materials:[['피클','https://www.pickle.com/ko']],
+  output:'피부 타입 셀프 체크 미니 앱 1개',
+  check:'의학적 진단처럼 보이지 않게 안내 문구를 꼭 넣어요. 고객 응답을 저장한다면 개인정보 수집 동의가 필요해요.',
+  example:'[예시] 질문 1. 세안 후 30분, 피부가 어떤가요? ① 당긴다 ② 편안하다 ③ 번들거린다'},
+ {id:11, tool:'claude', part:null, bonus:true, time:'보너스', title:'예약 문의 DM·리뷰 답글 템플릿',
+  before:'같은 질문(가격·위치·주차·예약)에 매번 새로 답장하고, 리뷰 답글을 미루던 일.',
+  ask:`{{매장}}({{형태}}, {{지역}})의 고객 응대 템플릿을 만들어줘. 말투는 다정하지만 짧게.
+1) 인스타 DM·카톡 자주 묻는 질문 6개 답변: 가격 / 위치·주차 / 예약 방법 / 첫 방문 소요 시간 / 생리 기간·민감 피부 관리 가능 여부 / 환불·노쇼 규정
+2) 네이버 리뷰 답글 3종: 칭찬 리뷰 / 아쉬움 리뷰 / 사진 없는 짧은 리뷰
+3) 노쇼 방지 예약 전날 안내 메시지
+가격·규정처럼 내가 정하지 않은 내용은 [직접 입력] 칸으로 비워 둬.`,
+  more:'아쉬움 리뷰 답글을 3가지 강도(사과 중심 / 개선 약속 중심 / 사실 설명 중심)로 다시 써줘.',
+  steps:[
+   ['부탁 보내기','클로드에 첫 부탁을 붙여넣어요.'],
+   ['[직접 입력] 채우기','가격·규정 칸을 내 기준으로 채워요.'],
+   ['카톡 채널에 저장','완성한 답변은 카카오톡 채널 자동응답·저장 답변으로 옮길 수 있어요.']
+  ],
+  fallback:'ChatGPT에 같은 부탁을 넣어도 돼요.',
+  materials:[['클로드','https://claude.ai'],['카카오톡 채널','https://business.kakao.com']],
+  output:'FAQ 답변 6개 + 리뷰 답글 3종 + 예약 전날 안내',
+  check:'고객 개인정보(이름·연락처)를 AI에 넣지 않아요. 아쉬움 리뷰에는 변명보다 사실과 개선 약속을 써요.',
+  example:'[예시] 위치·주차: 국민대 정문에서 도보 5분, [건물명] 3층이에요. 주차는 [직접 입력]. 오시는 길 사진을 카톡으로 보내드릴게요!'},
+ {id:12, tool:'gpt', part:null, bonus:true, time:'보너스', title:'창업 비용·가격·손익분기 한 장 계산',
+  before:'인테리어·장비부터 사고, 한 달에 손님이 몇 명 와야 버티는지는 모른 채 가격을 정하던 일.',
+  ask:`{{지역}}에서 {{형태}}를 열 때의 창업 비용과 손익분기를 계산하는 표를 만들어줘. 주력은 {{주력}}, 가격대는 {{가격}}이야.
+1) 초기 비용 항목표: 보증금, 인테리어, 관리 베드·스티머·소독기 등 장비, 첫 제품 재고, 간판·촬영·홍보, 인허가·위생교육, 예비비. 금액 칸은 비워 두고 [직접 조사]로 표시
+2) 월 고정비 항목: 월세, 관리비, 공과금, 제품 소모품, 예약·결제 수수료, 광고비, 내 인건비 목표
+3) 손익분기 공식: 월 고정비 ÷ (1회 평균 단가 − 1회 재료비) = 한 달에 필요한 관리 횟수, 하루 평균으로도 환산
+4) 회원권(5회·10회) 할인율을 바꿨을 때 손익분기가 어떻게 달라지는지 예시 3개
+숫자를 지어내지 말고, 내가 넣을 칸과 계산식만 만들어줘. 구글 시트에 붙여넣을 수 있게 탭으로 구분해줘.`,
+  more:'내가 채운 숫자로 다시 계산하고, 첫 3개월 동안 손익분기를 넘기려면 신규 고객·재방문 고객이 각각 몇 명 필요할지 알려줘. 가정은 표시해줘.',
+  steps:[
+   ['부탁 보내기','ChatGPT에 첫 부탁을 붙여넣어 항목표와 계산식을 받아요.'],
+   ['구글 시트로 옮기기','표를 구글 시트에 붙여넣고 [직접 조사] 칸을 표시해요.'],
+   ['실제 숫자 조사','부동산 앱 월세, 장비 쇼핑몰 가격, 실습 1의 경쟁 매장 가격으로 칸을 채워요.'],
+   ['다시 계산','“한 번 더” 요청으로 내 숫자 기준 손익분기를 받아요.']
+  ],
+  fallback:'클로드나 제미나이에 같은 부탁을 넣어도 돼요. 계산은 시트 수식으로 한 번 더 확인해요.',
+  materials:[['ChatGPT','https://chatgpt.com'],['구글 시트','https://sheets.google.com'],['피부관리실 창업 법령 안내','https://www.easylaw.go.kr/CSP/CnpClsMain.laf?ccfNo=1&cciNo=1&cnpClsNo=1&csmSeq=1012&menuType=cnpcls&popMenu=ov']],
+  output:'초기 비용표 + 월 고정비표 + 손익분기(월·하루 관리 횟수)',
+  check:'AI가 넣은 금액은 쓰지 않고 직접 조사한 숫자만 써요. 이 표는 사업계획서의 사업비 집행 계획과 성장 전략에 그대로 쓰여요.',
+  example:`[예시 · 계산식]
+월 고정비 300만 원 ÷ (단가 5만 원 − 재료비 0.8만 원) ≈ 72회/월 → 주 6일 기준 하루 약 3회`}
+];
+
+/* ===================== 사용 설명서 ===================== */
+const MANUAL = [
+ {key:'modu', title:'모두의 AI (정부 무료 AI)', url:'https://ai4all.go.kr', items:[
+  ['무엇인가요','정부가 지원하고 민간 기업이 운영하는 전 국민 무료 AI 서비스예요. 2026년 12월 15일부터 누구나 쓸 수 있어요. 카카오 “톡톡박사”, SKT “에이닷올(A.ll)”, KT “이음큐브” 세 서비스가 있어요.'],
+  ['어떻게 여나요','톡톡박사: ai4all.kakao.com의 “톡톡박사 시작하기”를 누르면 카카오톡에서 바로 열려요(PC는 카카오계정 로그인, 만 14세 이상, 앱 설치 불필요). 에이닷올: 1532-1000으로 전화나 문자. 이음큐브: 모바일·포털·TV 등. 전체 안내는 ai4all.go.kr.'],
+  ['오늘 쓰는 기능','혜택알리미: 내 상황을 말하면 맞는 정부 혜택과 신청 절차를 안내해요. 톡톡박사는 한글 문서 편집도 지원해요.'],
+  ['주의','아직 초창기 서비스라 답이 틀리거나 부족할 수 있어요. 날짜·금액은 공고 원문으로 확인하고, 주민등록번호 같은 민감한 정보는 넣지 않아요.']
+ ], src:[['톡톡박사 공식 소개','https://ai4all.kakao.com/pages/intro'],['뉴닉 · 모두의 AI 출시 정리(2026-12-15)','https://newneek.co/@newneek/article/49606']]},
+ {key:'pickle', title:'피클 (휴대폰 AI 비서)', url:'https://www.pickle.com/ko', items:[
+  ['무엇인가요','질문에 답하는 데서 그치지 않고, 사이트를 직접 열어 조사하고 전화·예약·주문까지 대신 하는 개인 AI 에이전트 앱이에요(iOS·안드로이드).'],
+  ['비용','한국에서는 무료이고 하루 사용량 한도가 있어요. 한도는 매일 새벽 4시에 다시 채워져요.'],
+  ['오늘 쓰는 기능','여러 사이트를 돌며 비교·정리하기(실습 1), 미니 앱 만들기(보너스). 문서·이미지 만들기도 가능해요.'],
+  ['주의','결제·예약·전화처럼 중요한 일은 승인 전에 확인을 받아요. 수업에서는 조사까지만 하고 “전화·예약은 하지 마”를 부탁에 꼭 넣어요. 연결한 계정의 내용을 넓게 읽을 수 있으니 필요한 앱만 연결해요. 일부 사이트는 AI 에이전트 접속을 막아요.']
+ ], src:[['피클 도움말','https://www.pickle.com/help/start/what-is-pickle'],['Google Play 앱 소개','https://play.google.com/store/apps/details?hl=ko&id=com.pickle.client']]},
+ {key:'gpt', title:'ChatGPT', url:'https://chatgpt.com', items:[
+  ['오늘 쓰는 기능','긴 표 만들기(페르소나·캘린더), 이미지 생성(커버), 평가위원 역할 피드백.'],
+  ['잘 쓰는 법','자료(조사표·페르소나)를 같이 붙여넣고, 원하는 표의 열 이름을 정해 주고, “지어내지 마”를 꼭 넣어요.'],
+  ['프로젝트 기능','같은 매장 작업은 한 프로젝트(또는 한 대화)에 모아 두면 앞의 결과를 이어서 써요.'],
+  ['주의','무료 플랜은 이미지 생성·고급 기능 사용량이 제한돼요. 고객 개인정보는 넣지 않아요.']
+ ]},
+ {key:'google', title:'구글: 제미나이 · NotebookLM · Flow', url:'https://gemini.google.com', items:[
+  ['제미나이','구글 검색과 연결된 정리에 강해요. 채널 문구(실습 4), 시장 조사 대안(실습 1)에 써요. 앱에서 이미지·영상 만들기도 계정에 따라 쓸 수 있어요.'],
+  ['NotebookLM','PDF·문서를 올리면 그 자료 안에서만 답해요. 공고문 평가 항목·제외 대상 찾기(실습 9)에 좋아요. notebooklm.google.com'],
+  ['Flow','구글의 AI 영상 제작 도구예요. 이미지를 만들고 그 이미지를 시작 장면으로 짧은 영상을 만들어요(실습 7). 구독이 없어도 하루 50 크레딧이 주어지고, 모델마다 쓰는 크레딧이 달라요. 사용량이 몰리는 시간(한국 시간 밤 11시~새벽 2시)에는 무료 계정의 영상 생성이 안 될 수 있어요.'],
+  ['주의','같은 구글 계정으로 로그인해 두면 세 도구를 오가기 쉬워요. 학교 계정은 일부 기능이 막혀 있을 수 있어요.']
+ ], src:[['구글 Flow','https://labs.google/fx/ko/tools/flow'],['Flow 크레딧 안내','https://support.google.com/flow/answer/16526234?hl=ko'],['NotebookLM','https://notebooklm.google.com']]},
+ {key:'claude', title:'클로드 (Claude)', url:'https://claude.ai', items:[
+  ['오늘 쓰는 기능','브랜드 문장(실습 3), 영상 대본(실습 6), 사업계획서 PSST(실습 9), 고객 응대 템플릿(보너스).'],
+  ['잘 쓰는 법','형식(표·개조식), 금지 표현, 모르는 칸은 [확인 필요]로 비워 두라는 규칙을 함께 줘요. 긴 자료를 붙여도 흐름을 잘 유지해요.'],
+  ['프로젝트','매장 정보·브랜드 말투를 프로젝트 지침에 넣어 두면 매번 다시 설명하지 않아도 돼요.'],
+  ['주의','무료 플랜은 사용량 한도가 있어요. 막히면 같은 부탁을 ChatGPT에 넣어요.']
+ ]},
+ {key:'edit', title:'편집 앱: CapCut · Edits', url:'https://www.capcut.com', items:[
+  ['CapCut','컷 편집, 자동 자막, 템플릿, 음원. 휴대폰·PC 모두 가능.'],
+  ['Edits','인스타그램이 만든 영상 편집 앱. 릴스로 바로 올리기 편해요.'],
+  ['내보내기','세로 9:16, 1080×1920. 자막은 한 줄 15자 이내, 화면 아래쪽 버튼에 가리지 않게 가운데쯤.'],
+  ['저작권','음원은 앱이 제공하는 상업 이용 가능 음원이나 플랫폼 음원 라이브러리를 써요.']
+ ]}
+];
+
+/* ===================== 정부지원사업 2027 (2026-12-19 기준) ===================== */
+const GOV = {
+ rows:[
+  ['모두의 창업','중소벤처기업부','연령·학력·경력 제한 없이 아이디어로 도전하는 오디션형. 예비창업자(사업자등록 없음) 신청 가능','2027년 예산 4,411억 원, 연 2회 2만 명 규모 계획. 라운드별 창업활동자금 500만 원·사업화 자금 3,000만 원으로 상향 계획. 3기 아이디어 심사 1분기 계획(공고 전)'],
+  ['예비창업패키지','중소벤처기업부','예비창업자 대상, PSST 사업계획서 평가','2027년 별도 예산 없이 모두의 창업으로 통합되는 흐름(공고 미게시)'],
+  ['혁신 소상공인 창업지원(옛 신사업창업사관학교) · 모두의 창업 로컬트랙','소상공인시장진흥공단','예비 소상공인. 교육·점포경영체험·멘토링 뒤 사업화 자금(로컬트랙은 지역 기반 창업)','2026년엔 소진공이 모두의 창업 로컬트랙을 운영. 2027년 일정·자격은 공고 전. 소상공인24·modoo.or.kr 확인, 옛 이름으로만 검색하지 않기'],
+  ['초기창업패키지','중소벤처기업부·창업진흥원','업력 3년 이내 창업기업','2027년 존속 보도. 참여기업 모집 공고는 1~2월 예정'],
+  ['2027 창업지원사업 통합공고','중소벤처기업부','전 부처 창업 지원사업 한눈에','작년엔 12월 19일 발표. 올해도 12월 하순 예상']
+ ],
+ src:[['모두의창업 FAQ(2026-12-14 기준)','https://modoo.business/faq'],['독스헌트 · 신사업창업사관학교와 로컬트랙(12-11)','https://docshunt.ai/blog_detail/new-business-startup-academy-modoo-local-track'],['콕지원 · 2027 예비창업패키지 정리(12-11)','https://kokjiwon.com/guides/pre-startup-package-2027'],['swp · 2027 통합공고 현황','http://www.swp.io.kr/guide/tonghap-gonggo-2027.html'],['모두의 창업 공식','https://www.modoo.or.kr/intro']]
+};
+const PSST = [
+ ['문제 인식 (Problem)','국내외 시장 현황과 문제점, 개발 필요성','실습 1 시장 조사표 + 실습 2 페르소나'],
+ ['실현 가능성 (Solution)','구체화 계획·일정, 차별성, 사업비 집행 계획','실습 4 채널 + 실습 5 콘텐츠 + 실습 7 영상'],
+ ['성장 전략 (Scale-up)','경쟁사 분석, 시장 진입, 수익 모델, 자금 확보, 로드맵','실습 1 경쟁 비교 + 실습 3 포지셔닝 + 가격 정책'],
+ ['팀 구성 (Team)','대표자 역량, 팀원·협력 기관','전공·자격·실습 경험, 협력할 사람']
+];
+
+/* ===================== 상태 & 유틸 ===================== */
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, x => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+let store = Object.assign({}, SAMPLE, JSON.parse(localStorage.getItem('skinlab.store') || '{}'));
+const isSample = () => FIELDS.every(([k]) => store[k] === SAMPLE[k]);
+const fill = t => t.replace(/\{\{(.+?)\}\}/g, (_, k) => store[k] || SAMPLE[k] || k);
+const fillHTML = t => esc(t).replace(/\{\{(.+?)\}\}/g, (_, k) => `<mark>${esc(store[k] || SAMPLE[k] || k)}</mark>`);
+let clock;
+function toast(msg){ $('#status').innerHTML = `<span class="toast">${esc(msg)}</span>`; clearTimeout(clock); clock = setTimeout(() => $('#status').textContent = '', 3200); }
+async function copy(text, msg){ try{ await navigator.clipboard.writeText(text); }catch{ const a=document.createElement('textarea'); a.value=text; document.body.append(a); a.select(); document.execCommand('copy'); a.remove(); } toast(msg || '복사했어요. AI 대화창에 붙여넣으세요.'); }
+const checks = JSON.parse(localStorage.getItem('skinlab.checks') || '{}');
+
+/* ===================== 화면들 ===================== */
+function viewStart(){
+ const outputs = [
+  ['01','경쟁 매장 비교표','피클','우리 동네 관리실 10곳의 가격·리뷰·빈틈'],
+  ['02','내 첫 고객 페르소나','ChatGPT','이름·하루·고민·망설임이 있는 한 사람'],
+  ['03','매장 이름과 한 줄 소개','클로드','“OO한 사람을 위한 OO 관리실”'],
+  ['04','채널 프로필 문구','제미나이','인스타·플레이스·블로그·유튜브·카톡'],
+  ['05','4주 콘텐츠 캘린더','ChatGPT','정보·과정·사람·증거 12개'],
+  ['06','30초 대본 + 15초 릴스','클로드 · 구글 Flow · 편집 앱','손 클로즈업 3컷 + AI 분위기 컷'],
+  ['07','PSST 사업계획서 1장','모두의 AI · NotebookLM · 클로드','지원사업 찾기부터 평가위원 피드백까지']
+ ];
+ const map = ['시장 조사','고객 정하기','브랜드','채널','콘텐츠','영상','자금'];
+ return `
+ <section class="cinema" id="cinema" aria-label="인트로">
+  <div class="screen">
+   <canvas id="scene" aria-hidden="true"></canvas>
+   <div class="t3d-stage" aria-hidden="true"><div class="t3d">GLOW LAB</div></div>
+   <div class="t3d-sub" aria-hidden="true">SKIN BUSINESS · AI LIVE</div>
+   <div class="wrap cin">
+    <p class="mono index">${esc(CONFIG.classDate)} · KOOKMIN UNIV. · 피부미용 전공 창업컨설팅</p>
+    <a class="skip" href="#outputs">인트로 건너뛰기 ↘</a>
+    <p class="mono scrollhint" aria-hidden="true">SCROLL ↓</p>
+    <div class="reveal-h">
+     <p class="mono" style="color:#f6cdb1">120 MIN · HANDS-ON · ${esc(CONFIG.org)} ${esc(CONFIG.instructor)}</p>
+     <h1 class="reel-title">기술은 손에,<br><span>홍보는 AI에게.</span></h1>
+     <p class="lead">고객 한 명을 정하고, 채널을 세우고, 30초 영상과 사업계획서 1장까지. 2시간 동안 내 피부관리실의 첫 달을 AI 다섯 개와 함께 설계합니다.</p>
+     <div class="actions"><a class="btn primary" href="#/curriculum">120분 커리큘럼 보기 ↓</a><a class="btn" href="#/labs">실습 바로 가기</a><a class="btn" href="#/mystore">내 매장으로 시작</a></div>
+    </div>
+   </div>
+  </div>
+ </section>
+ <div class="wrap">
+  <section class="sec" id="instructor">
+   <p class="eyebrow">00 / INSTRUCTOR</p>
+   <div class="inst">
+    <figure class="inst-photo"><img src="data:image/jpeg;base64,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" alt="김영현 강사" width="640" height="768" loading="lazy"></figure>
+    <div class="inst-body">
+     <p class="mono" style="color:var(--acc)">${esc(CONFIG.org)} · ${esc(CONFIG.instructor)}</p>
+     <h2 class="big" style="margin:.2em 0 .1em">김영현</h2>
+     <p class="inst-role">글로벌 비즈니스 전략가 &amp; 창업·투자 컨설턴트</p>
+     <ul class="inst-list"><li>정부지원금 누적 100억 원 이상 유치</li><li>前) 해외수출상담 전문위원</li><li>前) 관공서·공공기관·기업 외 다수 강의 / 컨설팅</li><li>前) 크루즈 면세점 운영</li><li>前) 롯데·신라·신세계 면세점 벤더사 운영</li><li>前) 일본·미국·동남아 매니지먼트 프로덕션 운영</li><li>前) 교육·IT·공연기획 운영</li><li>前) 엔젤투자·AC·VC 경력</li><li>前) 사이버복지대학 평생교육원 부원장 전임교수</li><li>한국콘텐츠능률협회 부회장</li><li>AI 교육 회사 및 플랫폼 운영</li><li>광고 대행사 운영</li></ul>
+    </div>
+   </div>
+  </section>
+  <section class="sec" id="outputs">
+   <p class="eyebrow">01 / TODAY'S OUTPUT</p>
+   <h2 class="big">오늘 손에 쥘 7가지</h2>
+   <p class="intro">매장이 없어도 괜찮아요. 가상 매장 “${esc(SAMPLE.매장)}”로 같이 연습하고, 원하는 사람은 <a class="ink" href="#/mystore"><u>내 매장 설정</u></a>에 아이디어를 넣으면 모든 프롬프트가 내 가게 이야기로 바뀝니다.</p>
+   <div class="grid g4">${outputs.map(o=>`<div class="card"><span class="num">${o[0]}</span><h3>${o[1]}</h3><p>${o[3]}</p><div class="foot"><span>${o[2]}</span></div></div>`).join('')}
+    <a class="card" href="#/curriculum" style="justify-content:center;border-style:dashed"><h3>순서대로 따라가기 →</h3><p>목차 = 창업 순서. 실습마다 복사용 부탁문과 대안이 준비돼 있어요.</p></a></div>
+  </section>
+  <section class="sec">
+   <p class="eyebrow">02 / STARTUP MAP</p>
+   <h2 class="big">창업 순서가 곧 오늘의 목차</h2>
+   <ol class="steps4" style="grid-template-columns:repeat(7,1fr)">${map.map((m,i)=>`<li><b>0${i+1}</b><h3 style="font-size:18px">${m}</h3></li>`).join('')}</ol>
+   <ul class="toc">${TIMELINE.map((t,i)=>`<li><a href="#/curriculum/${i}"><span class="mono">${t.time}분</span><span>${esc(t.title)}</span></a></li>`).join('')}</ul>
+  </section>
+  <section class="sec">
+   <p class="eyebrow">02-B / LICENSE &amp; OPEN</p>
+   <h2 class="big">피부관리실을 열기까지 5단계</h2>
+   <p class="intro">홍보보다 먼저 지켜야 할 순서예요. 미용사(피부) 면허가 없으면 피부관리실을 열거나 그 일을 할 수 없어요(면허자의 감독을 받는 보조 업무는 예외).</p>
+   <div class="grid" style="grid-template-columns:repeat(5,minmax(0,1fr))">
+    <div class="card"><span class="num">1</span><h3>미용사(피부) 면허</h3><p>국가자격 취득 뒤 시·군·구청에 면허 신청.</p></div>
+    <div class="card"><span class="num">2</span><h3>위생교육 3시간</h3><p>영업신고 전 이수. 한국피부미용사회중앙회에서 실시, 개업 뒤에도 매년.</p></div>
+    <div class="card"><span class="num">3</span><h3>입지·시설</h3><p>제1종 근린생활시설 건물. 독립된 공간 또는 분리·구획, 소독 장비와 소독 전·후 기구를 나눠 담는 용기.</p></div>
+    <div class="card"><span class="num">4</span><h3>영업신고</h3><p>신고서·시설 개요서·교육수료증을 구청에 제출. 신고 없이 영업하면 처벌 대상.</p></div>
+    <div class="card"><span class="num">5</span><h3>사업자등록</h3><p>영업신고증 사본·임대차계약서로 세무서 또는 홈택스. 사업 개시 20일 이내.</p></div>
+   </div>
+   <p class="src">출처: <a href="https://www.easylaw.go.kr/CSP/FileDownload.do?csmfldSeq=1012&flType=pdf&onhunqnaYn=N" target="_blank" rel="noopener">찾기 쉬운 생활법령 · 피부관리실 창업·운영</a> · <a href="https://bizvian.com/beauty-salon-business-registration/" target="_blank" rel="noopener">미용업 영업신고 절차 정리(2026)</a>. 정부지원사업에 예비창업자로 낼 계획이면 사업자등록 시점을 공고와 맞춰요.</p>
+  </section>
+  <section class="sec">
+   <p class="eyebrow">03 / AI TOOLKIT</p>
+   <h2 class="big">AI 5종, 이렇게 나눠 씁니다</h2>
+   <p class="intro">하나의 AI로 다 하지 않아요. 단계마다 잘하는 도구에 맡기고, 결과를 다음 도구에 넘깁니다.</p>
+   <div class="grid">${Object.entries(TOOLS).map(([k,t])=>`<a class="card" href="#/manual/${k}"><div>${tag(k)}</div><h3>${t.role}</h3><p>${t.desc}</p><div class="foot"><span>사용 설명서</span><span>→</span></div></a>`).join('')}</div>
+  </section>
+  <section class="sec">
+   <p class="eyebrow">04 / HOW IT WORKS</p>
+   <h2 class="big">AI에게 맡기는 네 단계</h2>
+   <p class="intro">프롬프트를 외우지 않아도 돼요. 사람에게 부탁하듯 말하고, 결과를 보고, 다시 말하면 됩니다.</p>
+   <ol class="steps4">
+    <li><b>01</b><h3>상황과 자료 말하기</h3><p>무엇이 필요한지, 어떤 자료를 쓸지, 어디서 멈출지(전화·게시·결제 금지) 말해요.</p></li>
+    <li><b>02</b><h3>첫 결과 보기</h3><p>표·초안을 그대로 읽어요. 바로 고치지 말고 빠진 것부터 찾아요.</p></li>
+    <li><b>03</b><h3>한 번 더 요청</h3><p>실습마다 있는 “한 번 더” 문장으로 결과를 좁히고 다듬어요.</p></li>
+    <li><b>04</b><h3>원본과 대조</h3><p>가격·날짜·금액은 원문 링크를 열어 직접 확인해요.</p></li>
+   </ol>
+   <div class="tip"><p class="mono">RULE / 피부미용 광고에서 꼭 지킬 것</p><p style="margin-top:8px"><strong>피부관리실은 의료기관이 아니에요.</strong> “치료·완치·재생·흉터 제거·처방”처럼 의료 행위로 오해할 표현, 효과를 단정하는 표현은 쓰지 않아요. 전후 사진·후기는 고객 동의를 받고, 협찬·체험단 후기는 대가 사실을 밝혀요. 애매하면 관할 보건소나 전문가에게 확인하세요.</p></div>
+  </section>
+  <section class="sec">
+   <p class="eyebrow">05 / BEFORE CLASS</p>
+   <h2 class="big">사전 체크 & 단톡방 공지</h2>
+   <div class="split">
+    <div class="box"><h2>수업 전 체크리스트</h2><ul class="checks">
+     ${[['pre1','노트북(또는 태블릿) + 휴대폰 충전'],['pre2','ChatGPT 로그인 (chatgpt.com)'],['pre3','구글 계정으로 제미나이·NotebookLM 로그인'],['pre4','클로드 가입·로그인 (claude.ai)'],['pre5','피클 앱 설치·가입 (초대 링크 필요 시 강사에게)'],['pre6','ai4all.kakao.com에서 “톡톡박사 시작하기” 눌러 카톡 대화 열어 보기'],['pre7','CapCut 또는 인스타그램 Edits 앱 설치']].map(([id,t])=>`<li><input type="checkbox" id="${id}" data-check="${id}" ${checks[id]?'checked':''}><label for="${id}">${t}</label></li>`).join('')}
+    </ul></div>
+    <div class="box"><h2>단톡방 공지 문구</h2><pre id="notice">${esc(noticeText())}</pre><div class="links"><button class="btn primary sm" data-copy-notice>공지 복사</button>${CONFIG.pickleInvite?`<button class="btn sm" data-copy-invite>피클 초대 링크 복사</button>`:''}</div></div>
+   </div>
+  </section>
+  <section class="sec">
+   <p class="eyebrow">06 / AFTER CLASS</p>
+   <h2 class="big">수업 뒤 30일 실행표</h2>
+   <div class="grid g4">
+    <div class="card"><span class="num">1주</span><h3>계정 열기</h3><p>인스타 프로페셔널 계정, 유튜브 채널, 카카오톡 채널 개설. 실습 4 문구로 프로필 완성.</p></div>
+    <div class="card"><span class="num">2주</span><h3>릴스 3개</h3><p>캘린더의 과정·정보 콘텐츠부터. 완벽보다 꾸준히, 같은 요일·시간에.</p></div>
+    <div class="card"><span class="num">3주</span><h3>고객 인터뷰 10명</h3><p>페르소나와 비슷한 지인 10명에게 고민·가격·망설임을 물어 검증.</p></div>
+    <div class="card"><span class="num">4주</span><h3>지원사업 준비</h3><p>통합공고·모두의 창업 공고 확인, PSST 초안을 내 말로 다시 쓰기.</p></div>
+   </div>
+  </section>
+ </div>`;
+}
+function noticeText(){
+ return `[${CONFIG.classDate} 피부미용 창업컨설팅 특강 준비물]
+오늘은 직접 만드는 실습 수업이에요. 아래 5분만 미리 준비해 주세요!
+1) 노트북 + 휴대폰(충전)
+2) ChatGPT, 클로드(claude.ai) 가입·로그인
+3) 구글 계정으로 제미나이·NotebookLM 접속 확인
+4) 휴대폰에 피클(Pickle) 앱 설치${CONFIG.pickleInvite ? ' · 초대 링크: ' + CONFIG.pickleInvite : ''}
+5) ai4all.kakao.com 에서 "톡톡박사 시작하기" 눌러 카톡 대화 열어 두기
+6) CapCut 또는 인스타그램 Edits 앱 설치
+※ 매장 아이디어가 있으면 '지역 · 주력 관리 · 원하는 고객' 한 줄 메모해 오세요.`;
+}
+
+function viewCurriculum(open){
+ const o = open == null ? 0 : +open;
+ return `<div class="wrap">
+ <header class="pagehead"><p class="eyebrow">02 / THE LIVE CUT · 120 MIN</p><h1>120분 커리큘럼</h1><p>창업 순서대로 9개 파트. 각 파트를 열면 목표, 핵심 내용, 확인 질문, 실습 링크가 나옵니다. 프로젝터로 띄울 때는 위의 <b>큰 글씨</b>를 켜세요.</p></header>
+ <div class="tl">${TIMELINE.map((t,i)=>`
+  <details ${i===o?'open':''} id="part-${i}">
+   <summary><span class="time">${t.time}분</span><div><h3>${esc(t.title)}</h3>${t.tools.length?`<div class="tags">${t.tools.map(tag).join('')}</div>`:''}</div><span class="pm">+</span></summary>
+   <div class="body">
+    <p class="goal">${esc(t.goal)}</p>
+    <ul class="pts">${t.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
+    <p class="ask">${esc(t.ask)}</p>
+    ${t.labs.length?`<div class="links">${t.labs.map(n=>{const L=LABS.find(x=>x.id===n);return `<a class="btn sm primary" href="#/lab/${n}">실습 ${n} · ${esc(L.title)} →</a>`}).join('')}</div>`:''}
+   </div>
+  </details>`).join('')}
+ </div>
+ <div class="tip"><p class="mono">LIVE TIP / 시간이 밀릴 때</p><p style="margin-top:8px">실습 4(채널 문구)와 실습 5(캘린더)는 “첫 부탁”만 보내고 결과는 집에서 다듬게 해요. 실습 7의 AI 영상 생성은 대기가 길면 이미지 줌 인으로 바로 대체해요. 정부지원사업(PART 8)과 사업계획서(PART 9)는 줄이지 않는 것을 권해요.</p></div>
+ </div>`;
+}
+
+function viewLabs(filter){
+ const f = filter || 'all';
+ const main = LABS.filter(l=>!l.bonus), bonus = LABS.filter(l=>l.bonus);
+ const card = l => `<a class="card" href="#/lab/${l.id}" data-tools="${[l.tool,...(l.extra||[])].join(' ')}"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><span class="num">${l.bonus?'B':l.id}</span>${tag(l.tool)}</div><h3>${esc(l.title)}</h3><p>${esc(l.before)}</p><p class="result"><b>결과물</b>${esc(l.output)}</p><div class="foot"><span>${esc(l.time)}</span><span>실습 열기 →</span></div></a>`;
+ return `<div class="wrap">
+ <header class="pagehead"><p class="eyebrow">03 / HANDS-ON LAB</p><h1>실습</h1><p>순서대로 하면 앞 실습의 결과가 다음 실습의 재료가 돼요. 각 실습의 “첫 부탁”에는 <span class="badge-store">현재 매장 <b>${esc(store.매장)}</b></span> 정보가 자동으로 들어갑니다.</p></header>
+ <div class="filter" role="group" aria-label="도구로 거르기">
+  <button class="chip" data-filter="all" aria-pressed="${f==='all'}">전체</button>
+  ${['pickle','gpt','google','claude','modu'].map(k=>`<button class="chip" data-filter="${k}" aria-pressed="${f===k}">${TOOLS[k].name}</button>`).join('')}
+ </div>
+ <div class="grid" id="labgrid">${main.map(card).join('')}</div>
+ <h2 style="font-size:30px;margin:56px 0 0">보너스 실습</h2>
+ <p class="muted" style="margin-top:6px">일찍 끝낸 사람, 집에서 이어 할 사람을 위한 실습이에요.</p>
+ <div class="grid" id="bonusgrid">${bonus.map(card).join('')}</div>
+ </div>`;
+}
+
+function viewLab(id){
+ const L = LABS.find(x=>x.id===+id); if(!L) return viewLabs();
+ const idx = LABS.indexOf(L), prev = LABS[idx-1], next = LABS[idx+1];
+ const T = L.part!=null ? TIMELINE[L.part] : null;
+ const toolName = L.id===7 ? 'ChatGPT · 구글 Flow' : (L.id===9 ? '클로드' : TOOLS[L.tool].name);
+ return `<div class="wrap">
+ <div class="lab-top"><a class="btn sm" href="#/labs">← 실습 목록</a>${prev?`<a class="btn sm" href="#/lab/${prev.id}" aria-label="이전 실습">← ${prev.bonus?'B':prev.id}</a>`:''}${next?`<a class="btn sm" href="#/lab/${next.id}" aria-label="다음 실습">${next.bonus?'B':next.id} →</a>`:''}${T?`<a class="btn sm" href="#/curriculum/${L.part}">커리큘럼 ${T.time}분</a>`:''}</div>
+ <header class="labhero">
+  <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="num">${L.bonus?'BONUS':'LAB '+L.id}</span>${tag(L.tool)}${L.id===7?tag('gpt')+tag('edit'):''}${L.id===9?tag('google')+tag('gpt'):''}<span class="mono">${esc(L.time)}</span></div>
+  <h1>${esc(L.title)}</h1>
+  <p class="before"><b>원래는</b>${esc(L.before)}</p>
+  <div class="saybar"><b>${toolName}에 이렇게 말하기</b><button class="btn sm primary" data-copy-ask="${L.id}">첫 부탁 복사</button>${isSample()?`<a class="badge-store" href="#/mystore">예시 매장 <b>${esc(store.매장)}</b> · 내 매장으로 바꾸기 →</a>`:`<span class="badge-store">내 매장 <b>${esc(store.매장)}</b> 반영됨</span>`}</div>
+  <div class="prompt">${fillHTML(L.ask)}</div>
+ </header>
+ <div class="split">
+  <div class="stack">
+   <section class="box"><h2>실습 순서</h2><ol class="steplist">${L.steps.map((s,i)=>{const cid=`l${L.id}s${i}`;return `<li><div><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p>${i===1?`<div class="more"><b>첫 답을 본 뒤, 이렇게 한 번 더</b>${fillHTML(L.more)} <button class="btn sm" style="margin-top:8px" data-copy-more="${L.id}">한 번 더 복사</button></div>`:''}<label><input type="checkbox" data-check="${cid}" ${checks[cid]?'checked':''}> 확인했어요</label></div></li>`}).join('')}</ol></section>
+   <details class="plain"><summary>막혔을 때 대안</summary><p class="muted" style="padding-bottom:14px">${esc(L.fallback)}</p></details>
+   ${L.gov?govBlock():''}
+   ${L.psst?psstBlock():''}
+   ${T?`<section class="box"><p class="mono">KEY POINTS / ${T.time}분</p><h2 style="margin-top:6px">이 시간의 핵심 내용</h2><ul class="pts">${T.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></section>`:''}
+  </div>
+  <aside class="stack">
+   <section class="box"><h2>열어 둘 곳</h2><div class="links">${L.materials.map(m=>`<a class="btn sm" href="${m[1]}" target="_blank" rel="noopener">${esc(m[0])} ↗</a>`).join('')}</div></section>
+   <section class="box"><h2>만들 결과물</h2><p>${esc(L.output)}</p><h3>확인할 점</h3><p class="muted">${esc(L.check)}</p></section>
+   <details class="plain"><summary>결과 예시 보기</summary><pre>${esc(fill(L.example))}</pre></details>
+   <div class="links"><button class="btn sm" onclick="print()">인쇄</button><button class="btn sm" data-copy-url>이 실습 주소 복사</button></div>
+  </aside>
+ </div>
+ </div>`;
+}
+function govBlock(){
+ return `<section class="box"><p class="mono">2027 / 한눈에 (2026-12-19 기준)</p><h2 style="margin-top:6px">정부지원사업, 올해 달라지는 것</h2>
+ <div style="overflow-x:auto"><table class="ptable"><thead><tr><th>사업</th><th>기관</th><th>대상</th><th>2027년 상황</th></tr></thead><tbody>${GOV.rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+ <div class="tip"><p><strong>사업자등록은 서두르지 않기.</strong> 예비창업자 자격으로 지원하려면 공고 자격을 확인하기 전에 사업자를 내지 않는 편이 안전해요. 홈택스에서 사업자등록사실여부증명원으로 내 상태를 확인할 수 있어요.</p></div>
+ <div class="tip"><p><strong>지원서에 숏폼을 붙일 수 있었어요.</strong> 2026년 모두의 창업 도전신청서에는 아이디어 설명 이미지(10장 이내)와 30~60초 숏폼 URL을 선택해 첨부할 수 있었어요. 실습 7에서 만든 릴스 실력이 그대로 쓰입니다. 2027년 양식은 공고에서 확인하세요.</p></div>
+ <p class="src">출처: ${GOV.src.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join(' · ')}. 금액·일정은 정부 계획·보도 기준이며 공고에서 바뀔 수 있어요.</p></section>`;
+}
+function psstBlock(){
+ return `<section class="box"><p class="mono">PSST / 오늘 만든 것이 들어가는 자리</p><h2 style="margin-top:6px">사업계획서 4칸 = 평가 4항목</h2>
+ <div style="overflow-x:auto"><table class="ptable"><thead><tr><th>항목</th><th>양식이 묻는 것</th><th>오늘의 재료</th></tr></thead><tbody>${PSST.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('')}</tbody></table></div>
+ <div class="tip"><p><strong>2026년 예비창업패키지 기준</strong> 목차 1쪽 제외 10페이지 이내, 양식 항목 삭제·변경 불가, 개인정보(이름·학교명 등) 마스킹, 서류·발표 70점 미만 제외. 대필·표절은 참여 제한·환수 대상이에요. 2027년 양식은 공고에서 다시 확인해요.</p></div>
+ <p class="src">출처: <a href="https://bizhelp.kr/support/pre-startup-package-apply-documents/" target="_blank" rel="noopener">비즈헬프 · 예비창업패키지 제출서류·PSST 정리(2026-12-10)</a></p></section>`;
+}
+
+function viewPlan(){
+ return `<div class="wrap">
+ <header class="pagehead"><p class="eyebrow">04 / ONE-PAGE PLAN</p><h1>한 장 강의안</h1><p>${esc(CONFIG.classTitle)} · 국민대학교 피부미용 전공 창업컨설팅 · 120분 · ${esc(CONFIG.org)} ${esc(CONFIG.instructor)}. 시간표와 핵심 내용, 실습을 한 화면에 모았어요. 인쇄해서 진행표로 쓰세요.</p>
+ <div class="actions"><button class="btn primary" onclick="print()">인쇄</button><button class="btn" data-copy-plan>강의안 텍스트 복사</button><button class="btn" data-dl-plan>TXT로 저장</button></div></header>
+ <div style="overflow-x:auto"><table class="ptable plan"><thead><tr><th>시간</th><th>파트 · 목표</th><th>핵심 내용</th><th>실습 · 도구</th></tr></thead><tbody>
+ ${TIMELINE.map((t,i)=>`<tr><td class="mono" style="white-space:nowrap">${t.time}분</td><td><b><a href="#/curriculum/${i}">${esc(t.title)}</a></b><br><span class="muted">${esc(t.goal)}</span></td><td><ul class="pts">${t.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></td><td>${t.labs.map(n=>{const L=LABS.find(x=>x.id===n);return `<a class="ink" href="#/lab/${n}"><u>실습 ${n}</u></a> ${esc(L.title)}<br><span class="muted">결과물: ${esc(L.output)}</span>`}).join('<br><br>')}${t.tools.length?`<div class="tags" style="display:flex;gap:4px;flex-wrap:wrap;margin-top:8px">${t.tools.map(tag).join('')}</div>`:''}</td></tr>`).join('')}
+ </tbody></table></div>
+ <div class="split" style="margin-top:24px">
+  <section class="box"><p class="mono">PREP / 강사 준비</p><h2 style="margin-top:6px">수업 전날·당일 체크</h2><ul class="checks">${[['ip1','시연용 ChatGPT·클로드·제미나이·NotebookLM·Flow 로그인, 휴대폰 피클·톡톡박사 로그인'],['ip2','피클 초대 링크를 CONFIG.pickleInvite에 넣고 단톡방 공지 발송'],['ip3','실습 1·6·7·9 예시 결과를 미리 만들어 두기(생성 대기·한도 대비)'],['ip4','교안 링크를 학생이 열 수 있게 공유(웹 게시 또는 파일 전달)'],['ip5','강의실 와이파이·핫스팟, 프로젝터 연결, “큰 글씨” 켜기'],['ip6','결과물 제출 방법 정하기(단톡방, 구글 드라이브 공유 폴더 등)'],['ip7','2027 창업지원사업 통합공고·모두의 창업 공고가 새로 났는지 당일 아침 확인']].map(([id,t])=>`<li><input type="checkbox" id="${id}" data-check="${id}" ${checks[id]?'checked':''}><label for="${id}">${t}</label></li>`).join('')}</ul></section>
+  <section class="box"><p class="mono">MATERIALS / 준비물</p><h2 style="margin-top:6px">학생 준비물</h2><ul><li>노트북 또는 태블릿 + 휴대폰(충전)</li><li>ChatGPT·클로드·구글 계정 로그인</li><li>피클 앱, 카카오톡(톡톡박사)</li><li>CapCut 또는 Edits 앱</li><li>매장 아이디어 한 줄(지역·주력 관리·원하는 고객)</li></ul><p class="muted" style="margin-top:10px">시작 페이지의 “단톡방 공지 문구”를 그대로 복사해 보내면 돼요.</p></section>
+ </div>
+ </div>`;
+}
+function planText(){
+ return `${CONFIG.classTitle} · 강의안 (${CONFIG.org} ${CONFIG.instructor})\n국민대학교 피부미용 전공 창업컨설팅 · 120분\n\n` + TIMELINE.map(t=>`■ ${t.time}분 ${t.title}\n목표: ${t.goal}\n${t.points.map(p=>'- '+p).join('\n')}\n확인 질문: ${t.ask}${t.labs.length?'\n실습: '+t.labs.map(n=>'실습 '+n+' '+LABS.find(x=>x.id===n).title).join(' / '):''}`).join('\n\n');
+}
+
+function viewManual(key){
+ return `<div class="wrap">
+ <header class="pagehead"><p class="eyebrow">05 / MANUAL</p><h1>사용 설명서</h1><p>오늘 쓰는 AI 5종과 편집 앱. 처음엔 하나만 열고, 한 문장으로 부탁하고, 결과를 보고 다음 말을 하면 됩니다.</p></header>
+ <div class="mfr"><nav class="mtabs" aria-label="설명서 고르기">${MANUAL.map(m=>`<a href="#/manual/${m.key}" aria-current="${m.key===key}">${esc(m.title.split(' (')[0].split(':')[0])}</a>`).join('')}</nav>
+ <div>${MANUAL.map(m=>`<section class="box msec" id="m-${m.key}"><div style="display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap"><h2 style="margin:0">${esc(m.title)}</h2><a class="btn sm" href="${m.url}" target="_blank" rel="noopener">열기 ↗</a></div>${m.items.map(it=>`<h3>${esc(it[0])}</h3><p class="muted">${esc(it[1])}</p>`).join('')}${m.src?`<p class="src">참고: ${m.src.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join(' · ')}</p>`:''}</section>`).join('')}
+ <section class="box msec"><h2>공통 원칙</h2><ul><li>수업에서는 결제·게시·예약·전화·제출을 실행하지 않고 초안까지만 만들어요.</li><li>고객 이름·연락처·사진 같은 개인정보는 AI에 넣지 않아요.</li><li>숫자·날짜·금액은 원문과 대조하고, 없으면 “확인 필요”로 남겨요.</li><li>AI로 만든 이미지·영상은 실제 매장·실제 결과처럼 쓰지 않아요.</li></ul></section>
+ </div></div></div>`;
+}
+
+function viewMyStore(){
+ return `<div class="wrap">
+ <header class="pagehead"><p class="eyebrow">06 / MY STORE</p><h1>내 매장으로 시작하기</h1><p>아래 칸을 채우면 모든 실습의 “첫 부탁”에 내 매장 정보가 자동으로 들어가요. 입력한 내용은 이 브라우저에만 저장되고 서버로 보내지 않아요. 모르는 칸은 예시 그대로 둬도 됩니다.</p></header>
+ <div class="split">
+  <section class="box"><h2>매장 아이디어</h2><form class="form" id="storeform">${FIELDS.map(([k,l,ph],i)=>`<div class="${i>=5?'full':''}"><label for="f-${k}">${l}</label>${i>=5?`<textarea id="f-${k}" name="${k}" placeholder="${esc(ph)}">${esc(store[k])}</textarea>`:`<input id="f-${k}" name="${k}" placeholder="${esc(ph)}" value="${esc(store[k])}">`}</div>`).join('')}</form>
+   <div class="actions"><button class="btn primary" data-save-store>저장하고 실습 1로 →</button><button class="btn" data-reset-store>예시 매장으로 되돌리기</button></div></section>
+  <aside class="stack"><section class="box"><h2>미리보기 · 실습 2 첫 부탁</h2><div class="prompt" id="storepreview">${fillHTML(LABS[1].ask)}</div></section>
+  <section class="box"><h2>모든 첫 부탁 한 번에</h2><p class="muted">실습 1~9의 첫 부탁을 순서대로 묶어 복사하거나 TXT로 저장해요. 집에서 이어 할 때 좋아요.</p><div class="actions"><button class="btn sm" data-copy-all>전체 복사</button><button class="btn sm" data-dl-all>TXT 저장</button></div></section></aside>
+ </div></div>`;
+}
+function allPrompts(){ return LABS.map(l=>`■ ${l.bonus?'보너스':'실습 '+l.id}. ${l.title} (${TOOLS[l.tool].name})\n\n[첫 부탁]\n${fill(l.ask)}\n\n[한 번 더]\n${fill(l.more)}`).join('\n\n\n'); }
+function download(name, text){ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'})); a.download=name; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),2000); toast('TXT 파일을 저장했어요.'); }
+
+/* ===================== 라우터 ===================== */
+let stopScene = () => {};
+function route(){
+ const h = location.hash.replace(/^#\/?/, '') || 'start';
+ const [r, arg] = h.split('/');
+ stopScene();
+ const app = $('#app');
+ let html, title = CONFIG.classTitle;
+ switch(r){
+  case 'curriculum': html = viewCurriculum(arg); title = '120분 커리큘럼'; break;
+  case 'labs': html = viewLabs(arg); title = '실습'; break;
+  case 'lab': { html = viewLab(arg); const L = LABS.find(x=>x.id===+arg); title = L ? L.title : '실습'; break; }
+  case 'plan': html = viewPlan(); title = '한 장 강의안'; break;
+  case 'manual': html = viewManual(arg || 'modu'); title = '사용 설명서'; break;
+  case 'mystore': html = viewMyStore(); title = '내 매장 설정'; break;
+  default: html = viewStart();
+ }
+ app.innerHTML = html;
+ document.title = `${title} | ${CONFIG.classTitle}`;
+ const navKey = r === 'lab' ? 'labs' : (['curriculum','labs','plan','manual','mystore'].includes(r) ? r : 'start');
+ document.querySelectorAll('[data-nav]').forEach(a => { if(a.dataset.nav === navKey) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
+ if(r === 'curriculum' && arg != null){ const el = document.getElementById('part-'+arg); if(el) setTimeout(()=>el.scrollIntoView({block:'start'}), 30); else scrollTo(0,0); }
+ else if(r === 'manual' && arg){ const el = document.getElementById('m-'+arg); if(el) setTimeout(()=>el.scrollIntoView({block:'start'}), 30); }
+ else scrollTo(0,0);
+ if(navKey === 'start') stopScene = bindScene();
+ if(r === 'mystore') bindStoreForm();
+}
+addEventListener('hashchange', route);
+
+/* ===================== 이벤트 ===================== */
+document.addEventListener('click', e => {
+ const b = e.target.closest('button,[data-filter]'); if(!b) return;
+ if(b.dataset.copyAsk){ const L = LABS.find(x=>x.id===+b.dataset.copyAsk); copy(fill(L.ask), '첫 부탁을 복사했어요. AI 대화창에 붙여넣으세요.'); }
+ else if(b.dataset.copyMore){ const L = LABS.find(x=>x.id===+b.dataset.copyMore); copy(fill(L.more), '“한 번 더” 요청을 복사했어요.'); }
+ else if(b.hasAttribute('data-copy-notice')) copy(noticeText(), '공지 문구를 복사했어요.');
+ else if(b.hasAttribute('data-copy-invite')) copy(CONFIG.pickleInvite, '피클 초대 링크를 복사했어요.');
+ else if(b.hasAttribute('data-copy-url')) copy(location.href, '이 실습 주소를 복사했어요.');
+ else if(b.hasAttribute('data-copy-plan')) copy(planText(), '강의안을 복사했어요.');
+ else if(b.hasAttribute('data-dl-plan')) download('피부미용_창업컨설팅_강의안.txt', planText());
+ else if(b.hasAttribute('data-copy-all')) copy(allPrompts(), '모든 실습 부탁을 복사했어요.');
+ else if(b.hasAttribute('data-dl-all')) download(`${store.매장}_AI실습_프롬프트.txt`, allPrompts());
+ else if(b.hasAttribute('data-save-store')){ saveStore(); toast('저장했어요. 모든 실습에 내 매장이 반영됩니다.'); location.hash = '#/lab/1'; }
+ else if(b.hasAttribute('data-reset-store')){ store = Object.assign({}, SAMPLE); localStorage.removeItem('skinlab.store'); route(); toast('예시 매장으로 되돌렸어요.'); }
+ else if(b.dataset.filter){ const f = b.dataset.filter; document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed', x===b)); document.querySelectorAll('#labgrid .card,#bonusgrid .card').forEach(c=>c.hidden = !(f==='all' || c.dataset.tools.split(' ').includes(f))); }
+});
+document.addEventListener('change', e => { const c = e.target.closest('[data-check]'); if(c){ checks[c.dataset.check] = c.checked; localStorage.setItem('skinlab.checks', JSON.stringify(checks)); } });
+function saveStore(){ const f = $('#storeform'); if(!f) return; FIELDS.forEach(([k]) => { const v = f.elements[k].value.trim(); store[k] = v || SAMPLE[k]; }); localStorage.setItem('skinlab.store', JSON.stringify(store)); }
+function bindStoreForm(){ const f = $('#storeform'); f.addEventListener('input', () => { const tmp = {}; FIELDS.forEach(([k]) => tmp[k] = f.elements[k].value.trim() || SAMPLE[k]); $('#storepreview').innerHTML = esc(LABS[1].ask).replace(/\{\{(.+?)\}\}/g, (_, k) => `<mark>${esc(tmp[k])}</mark>`); }); }
+
+/* 토글: 큰 글씨 / 테마 */
+const pref = JSON.parse(localStorage.getItem('skinlab.pref') || '{"big":false,"theme":"dark"}');
+function applyPref(){
+ document.documentElement.classList.toggle('big', pref.big); $('#bigToggle').setAttribute('aria-pressed', pref.big);
+ document.documentElement.dataset.theme = pref.theme; $('#themeToggle').textContent = pref.theme === 'dark' ? '밝은 화면' : '어두운 화면';
+ localStorage.setItem('skinlab.pref', JSON.stringify(pref));
+}
+$('#bigToggle').onclick = () => { pref.big = !pref.big; applyPref(); };
+$('#themeToggle').onclick = () => { pref.theme = pref.theme === 'dark' ? 'light' : 'dark'; applyPref(); };
+const qp = new URLSearchParams(location.search); if(qp.has('projector')){ pref.big = true; }
+applyPref();
+
+/* ===================== 3D 프로젝터 인트로 ===================== */
+function bindScene(){
+ const shell = $('#cinema'), c = $('#scene'); if(!shell || !c) return () => {};
+ const ctx = c.getContext('2d'), low = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ let w, h, raf = 0, p = 0, alive = true, t0 = performance.now();
+ const dust = Array.from({length:90}, () => ({u:Math.random(), v:Math.random()*2-1, s:Math.random()*1.6+.4, sp:Math.random()*.04+.01, a:Math.random()}));
+ const ease = (a,b,v) => { const x = Math.max(0, Math.min(1, (v-a)/(b-a))); return x*x*(3-2*x); };
+ function size(){ const r = c.getBoundingClientRect(), d = Math.min(1.6, devicePixelRatio || 1); w = c.width = Math.round(r.width*d); h = c.height = Math.round(r.height*d); }
+ function progress(){ const r = shell.getBoundingClientRect(); const tot = shell.offsetHeight - innerHeight; return Math.max(0, Math.min(1, -r.top / Math.max(1, tot))); }
+ function draw(time){
+  if(!w) return;
+  if(low) time = t0;
+  const mobile = w/h < .8, unit = Math.min(w/1300, h/760) * (mobile ? 1.35 : 1);
+  const move = ease(0, .28, p), light = ease(.22, .42, p), title = ease(.34, .66, p), head = ease(.62, .86, p);
+  shell.style.setProperty('--t', title.toFixed(3)); shell.style.setProperty('--h', head.toFixed(3));
+  const g = ctx.createLinearGradient(0,0,0,h); g.addColorStop(0,'#0d0a12'); g.addColorStop(.45,'#171019'); g.addColorStop(1,'#09080c'); ctx.fillStyle = g; ctx.fillRect(0,0,w,h);
+  const rg = ctx.createRadialGradient(w*.55,h*.36,0,w*.55,h*.36,Math.max(w,h)*.7); rg.addColorStop(0,'#4a2d3a55'); rg.addColorStop(1,'#0000'); ctx.fillStyle = rg; ctx.fillRect(0,0,w,h);
+  // floor
+  const fy = h*(mobile ? .33 : .47);
+  ctx.save(); ctx.translate(w*.5, fy); ctx.scale(1,.16); const fg = ctx.createRadialGradient(0,0,0,0,0,w*.5); fg.addColorStop(0,'#6b3f4f55'); fg.addColorStop(1,'#0000'); ctx.fillStyle = fg; ctx.beginPath(); ctx.arc(0,0,w*.5,0,7); ctx.fill(); ctx.restore();
+  // projector position
+  const px = (mobile ? w*.2 : w*.115) + (1-move) * -w*.5, py = fy - 70*unit - Math.abs(Math.sin(move*9.4))*(1-move)*40*unit;
+  const lx = px + 108*unit, ly = py - 30*unit;
+  // beam
+  if(light > .01){
+   const tx = mobile ? w*.55 : w*.6, topY = h*(mobile ? .3 : .12), botY = h*(mobile ? .5 : .5), spread = mobile ? w*.45 : w*.42;
+   ctx.save(); ctx.globalAlpha = light * .85;
+   const bg = ctx.createLinearGradient(lx, ly, tx, (topY+botY)/2); bg.addColorStop(0,'#ffe6c2cc'); bg.addColorStop(.35,'#f7c9a455'); bg.addColorStop(1,'#f6cdb10a');
+   ctx.fillStyle = bg; ctx.beginPath();
+   ctx.moveTo(lx, ly-8*unit); ctx.lineTo(tx+spread, topY); ctx.lineTo(tx+spread, botY); ctx.lineTo(lx, ly+8*unit);
+   ctx.closePath(); ctx.fill();
+   // dust
+   const tt = (time - t0)/1000;
+   dust.forEach(d => { const u = (d.u + tt*d.sp) % 1; const x = lx + (tx+spread-lx)*u, y = ly + d.v*((botY-topY)/2)*u + ((topY+botY)/2-ly)*u; ctx.globalAlpha = light * (.25 + .6*Math.abs(Math.sin(tt*.8 + d.a*6))) * (1-u*.6); ctx.fillStyle = '#ffe9cf'; ctx.beginPath(); ctx.arc(x, y, d.s*unit*1.4, 0, 7); ctx.fill(); });
+   ctx.restore();
+   const lg = ctx.createRadialGradient(lx,ly,0,lx,ly,60*unit); lg.addColorStop(0,`rgba(255,236,200,${.9*light})`); lg.addColorStop(1,'#0000'); ctx.fillStyle = lg; ctx.beginPath(); ctx.arc(lx,ly,60*unit,0,7); ctx.fill();
+  }
+  // shadow
+  ctx.save(); ctx.filter = 'blur(8px)'; ctx.fillStyle = '#000a'; ctx.beginPath(); ctx.ellipse(px, fy+4*unit, 120*unit, 14*unit, 0, 0, 7); ctx.fill(); ctx.restore();
+  // body
+  const body = (x,y,ww,hh,r,fill) => { ctx.beginPath(); ctx.roundRect(x,y,ww,hh,r); ctx.fillStyle = fill; ctx.fill(); };
+  const bgd = ctx.createLinearGradient(px-110*unit, py-70*unit, px+110*unit, py+40*unit); bgd.addColorStop(0,'#e3b18e'); bgd.addColorStop(.5,'#b07657'); bgd.addColorStop(1,'#5a3427');
+  body(px-110*unit, py-70*unit, 210*unit, 100*unit, 18*unit, bgd);
+  body(px-110*unit, py-70*unit, 210*unit, 22*unit, 14*unit, '#f2cbad55');
+  for(let i=0;i<4;i++) body(px-90*unit, py-38*unit+i*11*unit, 60*unit, 4*unit, 2*unit, '#3b2019aa');
+  body(px-60*unit, py+30*unit, 120*unit, 40*unit, 8*unit, '#2a2230');
+  body(px-80*unit, py+64*unit, 160*unit, 12*unit, 6*unit, '#1c1720');
+  // lens
+  const lgd = ctx.createRadialGradient(lx-6*unit, ly-6*unit, 2*unit, lx, ly, 30*unit); lgd.addColorStop(0,'#fff6e6'); lgd.addColorStop(.35,'#c9b8a8'); lgd.addColorStop(.7,'#3d3340'); lgd.addColorStop(1,'#16121a');
+  ctx.fillStyle = '#2b2430'; ctx.beginPath(); ctx.arc(lx-6*unit, ly, 34*unit, 0, 7); ctx.fill();
+  ctx.fillStyle = lgd; ctx.beginPath(); ctx.arc(lx, ly, 27*unit, 0, 7); ctx.fill();
+  // reels
+  const spin = (time - t0)/1000 * (0.6 + light*1.8) + move*8;
+  [[px-52*unit, py-128*unit, 54*unit], [px+44*unit, py-120*unit, 46*unit]].forEach(([x,y,r],k) => {
+   const rgd = ctx.createRadialGradient(x-r*.3, y-r*.3, r*.1, x, y, r); rgd.addColorStop(0,'#d9d3da'); rgd.addColorStop(1,'#6e6573');
+   ctx.fillStyle = rgd; ctx.beginPath(); ctx.arc(x,y,r,0,7); ctx.fill();
+   ctx.fillStyle = '#2a2430'; for(let i=0;i<5;i++){ const a = spin*(k?1.15:1) + i*Math.PI*2/5; ctx.beginPath(); ctx.arc(x+Math.cos(a)*r*.55, y+Math.sin(a)*r*.55, r*.2, 0, 7); ctx.fill(); }
+   ctx.fillStyle = '#c96d5a'; ctx.beginPath(); ctx.arc(x,y,r*.12,0,7); ctx.fill();
+  });
+ }
+ function loop(time){ if(!alive) return; p = progress(); draw(time); raf = requestAnimationFrame(loop); }
+ size(); addEventListener('resize', size);
+ raf = requestAnimationFrame(loop);
+ return () => { alive = false; cancelAnimationFrame(raf); removeEventListener('resize', size); };
+}
+
+route();
+</script>
+</body>
+</html>
